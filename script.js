@@ -1,14 +1,14 @@
 const projects = [
-  {year:2026,category:"science",title:"Proxima Centauri’s Angular Diameter Revisited",journal:"The Astronomical Journal",summary:"A reanalysis of interferometric observations revises the measured angular diameter and radius of our nearest stellar neighbor.",url:"https://arxiv.org/abs/2610.33373",art:"disk"},
+  {year:2026,category:"science",title:"Proxima Centauri’s Angular Diameter Revisited",journal:"The Astrophysical Journal",summary:"A reanalysis of interferometric observations revises the measured angular diameter and radius of our nearest stellar neighbor.",url:"https://arxiv.org/abs/2610.33373",art:"disk"},
   {year:2026,category:"science",title:"The Hot, Continuum-compact State of V509 Cassiopeiae",journal:"The Astrophysical Journal",summary:"CHARA diameters, CO-band angular-extension constraints, and companion limits for a yellow hypergiant.",url:"https://arxiv.org/abs/2608.28829",art:"halo"},
-  {year:2026,category:"science",title:"Empirical H- and K-band Limb Darkening for 31 CHARA Stars",journal:"The Astronomical Journal",summary:"An empirical near-infrared benchmark reveals a stronger change between H and K than several atmosphere models predict.",url:"https://arxiv.org/abs/2607.24956",image:"https://news.gsu.edu/files/2026/09/Charapic2.png",alt:"Illustrative H- and K-band limb darkening models of Procyon",credit:"Georgia State University · Procyon model illustration"},
+  {year:2026,category:"science",title:"Empirical H- and K-band Limb Darkening for 31 CHARA Stars",journal:"The Astronomical Journal",summary:"An empirical near-infrared benchmark reveals a stronger change between H and K than several atmosphere models predict.",url:"https://arxiv.org/abs/2607.24956",image:"assets/limb-darkening-figure-5.png",alt:"Measured H- and K-band limb-darkening coefficients for the CHARA sample compared with atmosphere models",credit:"Anugu et al. 2026 · Figure 5"},
   {year:2026,category:"science",title:"The Ba–Bb Subsystem in α Piscium: First Dual-field Interferometry at CHARA",journal:"The Astronomical Journal",summary:"Dual-field tracking and observation reveal the inner binary in the α Piscium system.",url:"https://arxiv.org/abs/2603.09489",image:"assets/chara-dual-field.webp",alt:"Dual-field CHARA schematic showing STST acquisition, MIRC-X tracking of A, MYSTIC observations of B, and differential optical path delay",credit:"CHARA dual-field scheme · supplied by N. Anugu",tallImage:true},
   {year:2026,category:"instrumentation",title:"CHARA Array Delay Lines: Upgrades and Performance",journal:"Journal of Astronomical Telescopes, Instruments, and Systems",summary:"Modernized optical path control and performance characterization for CHARA's delay lines.",url:"https://arxiv.org/abs/2602.16009",image:"assets/chara-delay-lines.webp",alt:"Annotated photograph of the six CHARA delay-line carts: S1, S2, W1, W2, E2, and E1",credit:"CHARA Array · image supplied by N. Anugu",wideImage:true},
   {year:2024,category:"instrumentation",title:"Silmaril: Real-time Instrument Software and Data Reduction",journal:"SPIE Proceedings",summary:"Detector acquisition, automatic alignment, fringe tracking, and the data pipeline for CHARA's sensitive H/K-band combiner.",url:"https://arxiv.org/abs/2406.17886",image:"assets/silmaril-figure-3.webp",alt:"Figure 3 software architecture of Silmaril, connecting the camera, server, shared memory, alignment, delay lines, and telemetry",credit:"Anugu et al. 2024 · Figure 3",wideImage:true},
-  {year:2024,category:"science",title:"Near-infrared Imaging of ρ Cassiopeiae",journal:"The Astrophysical Journal",summary:"Resolved H- and K-band stellar images show prominent surface structure and probe the circumstellar envelope.",url:"https://arxiv.org/abs/2408.02756",image:"https://chara.gsu.edu/files/images/anugu_2024_rho_cas_crop.jpg",alt:"CHARA H- and K-band reconstructed images of rho Cassiopeiae",credit:"CHARA Array · Anugu et al. 2024"},
-  {year:2024,category:"science",title:"RW Cephei During Rebrightening",journal:"The Astrophysical Journal Letters",summary:"Time-evolution images follow the hypergiant as it recovers from its Great Dimming.",url:"https://arxiv.org/abs/2408.11906",image:"https://chara.gsu.edu/files/images/RW-Cephei-brightening-1.png",alt:"CHARA reconstructions of RW Cephei at two epochs",credit:"CHARA Array · Anugu et al. 2023, 2024"},
-  {year:2023,category:"science",title:"The Great Dimming of RW Cephei",journal:"The Astronomical Journal",summary:"The first close-up CHARA images and spectral analysis point to dust obscuration during a remarkable fading event.",url:"https://arxiv.org/abs/2307.04926",image:"https://chara.gsu.edu/files/images/RW-Cephei-brightening-1.png",alt:"Two-epoch false-color CHARA images of RW Cephei",credit:"CHARA Array · Anugu et al. 2023, 2024"},
-  {year:2023,category:"science",title:"The Three-dimensional Orbit of AC Herculis",journal:"The Astrophysical Journal",summary:"A resolved binary orbit shows that binary-induced truncation alone cannot explain the large disk cavity.",url:"https://arxiv.org/abs/2305.02408",art:"orbit"},
+  {year:2024,category:"science",title:"Near-infrared Imaging of ρ Cassiopeiae",journal:"The Astrophysical Journal",summary:"Resolved H- and K-band stellar images show prominent surface structure and probe the circumstellar envelope.",url:"https://arxiv.org/abs/2408.02756",image:"https://chara.gsu.edu/files/images/anugu_2024_rho_cas_crop.jpg",alt:"CHARA H- and K-band reconstructed images of rho Cassiopeiae",credit:"CHARA Array · Anugu et al. 2024",art:"disk"},
+  {year:2024,category:"science",title:"RW Cephei During Rebrightening",journal:"The Astrophysical Journal Letters",summary:"Time-evolution images follow the hypergiant as it recovers from its Great Dimming.",url:"https://arxiv.org/abs/2408.11906",image:"assets/rw-cep-rebrightening.png",alt:"RW Cephei CHARA reconstructions during December 2022 dimming and July 2023 rebrightening",credit:"CHARA Array · Anugu et al. 2024"},
+  {year:2023,category:"science",title:"The Great Dimming of RW Cephei",journal:"The Astronomical Journal",summary:"The first close-up CHARA images and spectral analysis point to dust obscuration during a remarkable fading event.",url:"https://arxiv.org/abs/2307.04926",image:"assets/rw-cep-2023-figure-5.jpg",alt:"Figure 5 CHARA H- and K-band reconstructions of RW Cephei during its Great Dimming",credit:"Anugu et al. 2023 · Figure 5"},
+  {year:2023,category:"science",title:"The Three-dimensional Orbit of AC Herculis",journal:"The Astrophysical Journal",summary:"A resolved binary orbit shows that binary-induced truncation alone cannot explain the large disk cavity.",url:"https://arxiv.org/abs/2305.02408",image:"assets/ac-her-orbit-figure-2.png",alt:"Figure 2 CHARA astrometric measurements and best-fit visual orbit of the AC Herculis binary",credit:"Anugu et al. 2023 · Figure 2"},
   {year:2020,category:"instrumentation",title:"MIRC-X: A Six-telescope Interferometric Imager",journal:"The Astronomical Journal",summary:"Design, commissioning, and performance of the sensitive near-infrared CHARA beam combiner.",url:"https://arxiv.org/abs/2007.12320",image:"assets/mirc-x-figure-2.jpeg",alt:"Figure 2 photograph of the MIRC-X bench with labeled injection module, fibers, beam combiner, spectrograph, and C-RED ONE camera",credit:"Anugu et al. 2020 · Figure 2",wideImage:true},
   {year:2018,category:"instrumentation",title:"Near-infrared Beam Imaging and Guiding for GRAVITY",journal:"Monthly Notices of the Royal Astronomical Society",summary:"Acquisition-camera methods for multiple-telescope beam imaging and guiding at the VLTI.",url:"https://arxiv.org/abs/1801.10596",art:"guiding"}
 ];
@@ -29,14 +29,40 @@ function illustration(kind, title) {
   return `<svg viewBox="0 0 540 300" role="img" aria-label="Concept illustration for ${title.replaceAll('"','&quot;')}"><title>Concept illustration; not observational data</title>${background}${drawing}<text x="22" y="279" font-size="12" letter-spacing="2" fill="#d0e4dc" font-family="sans-serif">CONCEPT ILLUSTRATION</text></svg>`;
 }
 
+const projectCopy = {
+  "2610.33373": ["Proxima Centauri", "A revised interferometric radius for our nearest stellar neighbor."],
+  "2608.28829": ["V509 Cassiopeiae", "A compact continuum photosphere in a hot yellow hypergiant."],
+  "2607.24956": ["Limb darkening in 31 stars", "The observed H-to-K change is stronger than the tested models predict."],
+  "2603.09489": ["Dual-field interferometry", "α Piscium demonstrates CHARA's dual-field astrometry."],
+  "2602.16009": ["CHARA delay lines", "Modernized optical path control across the array."],
+  "2406.17886": ["Silmaril", "Instrument control and reduction software for a sensitive beam combiner."],
+  "2408.02756": ["ρ Cassiopeiae", "H- and K-band images resolve structure on a yellow hypergiant."],
+  "2408.11906": ["RW Cephei: rebrightening", "A second epoch follows the star's recovery from its Great Dimming."],
+  "2307.04926": ["RW Cephei: Great Dimming", "Resolved asymmetry links the fading event to dust obscuration."],
+  "2305.02408": ["AC Herculis", "A 3D orbit constrains the origin of its large circumbinary cavity."],
+  "2007.12320": ["MIRC-X", "A six-telescope near-infrared imager at CHARA."],
+  "1801.10596": ["GRAVITY acquisition camera", "Beam imaging and guiding for the VLTI interferometer."]
+};
+
 function card(project) {
-  const visual = project.image ? `<img src="${project.image}" alt="${project.alt}" loading="lazy"><span class="image-credit">${project.credit}</span>` : illustration(project.art, project.title);
-  return `<article class="project-card" data-category="${project.category}"><div class="project-visual${project.wideImage ? ' project-visual--wide' : ''}${project.tallImage ? ' project-visual--tall' : ''}">${visual}</div><div class="project-info"><p class="card-kicker">${project.category === "science" ? "Stellar science" : "Instrumentation & methods"} / ${project.year}</p><h3>${project.title}</h3><p>${project.summary}</p><div class="project-meta"><span>${project.journal}</span><a href="${project.url}" target="_blank" rel="noopener noreferrer" aria-label="Read paper: ${project.title}">Paper ↗</a></div></div></article>`;
+  const key = project.url.split('/').pop();
+  const [heading, line] = projectCopy[key] || [project.title, project.summary];
+  const visual = project.image ? `${project.art ? `<span class="image-fallback">${illustration(project.art, project.title)}</span>` : ''}<img src="${project.image}" alt="${project.alt}" loading="lazy" onerror="this.closest('.project-visual').classList.add('image-unavailable');this.remove()"><span class="image-credit">${project.credit}</span>` : illustration(project.art, project.title);
+  const destination = `href="${project.url}" target="_blank" rel="noopener noreferrer"`;
+  return `<article class="project-card" data-category="${project.category}"><a class="project-visual${project.wideImage ? ' project-visual--wide' : ''}${project.tallImage ? ' project-visual--tall' : ''}" ${destination} aria-label="Read paper: ${project.title}">${visual}</a><div class="project-info"><p class="card-kicker">${project.category === "science" ? "Science" : "Instrumentation"} · ${project.year}</p><h3><a ${destination}>${heading}</a></h3><p>${line}</p></div></article>`;
+}
+
+const featuredIds = ["2408.11906", "2607.24956", "2305.02408", "2603.09489", "2602.16009", "2007.12320"];
+const featured = document.querySelector('#featured-grid');
+if (featured) {
+  featured.innerHTML = featuredIds.map(id => projects.find(project => project.url.endsWith(id))).filter(Boolean).map(card).join('');
 }
 
 const grid = document.querySelector('#project-grid');
 if (grid) {
-  grid.innerHTML = projects.map(card).join('');
+  const ordered = [...featuredIds.map(id => projects.find(project => project.url.endsWith(id))).filter(Boolean),
+    ...projects.filter(project => !featuredIds.some(id => project.url.endsWith(id)))];
+  grid.innerHTML = ordered.map(card).join('');
   document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click', () => {
     const filter = button.dataset.filter;
     document.querySelectorAll('[data-filter]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
