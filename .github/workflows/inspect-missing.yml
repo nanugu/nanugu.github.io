@@ -1,0 +1,63 @@
+name: Inspect missing journal figures
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/inspect-missing.yml"
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install --quiet pymupdf
+      - name: Fetch alternate paper sources
+        run: |
+          python - <<'PY'
+          import urllib.request,urllib.parse,json,re,os,fitz
+          os.makedirs('missing-sources',exist_ok=True)
+          dois={
+           'fiber':'10.1093/mnras/stae2522',
+           'be':'10.3847/1538-4357/ad13ec',
+           'su':'10.1051/0004-6361/202245813',
+           'science':'10.1126/science.aba4633',
+           'nitrogen':'10.24840/2183-6493_001.002_0006',
+           'shack':'10.1007/s12596-012-0112-y'}
+          def fetch(url,timeout=25):
+           req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 (nanugu@gsu.edu)'})
+           with urllib.request.urlopen(req,timeout=timeout) as r:return r.read(50_000_000)
+          for name,doi in dois.items():
+           print('PAPER',name,doi,flush=True)
+           try:
+            work=json.loads(fetch('https://api.openalex.org/works/https://doi.org/'+urllib.parse.quote(doi,safe='/')))
+            print('OA URLS',name,[x.get('pdf_url') for x in work.get('locations',[]) if x.get('pdf_url')],flush=True)
+            urls=[x.get('pdf_url') for x in work.get('locations',[]) if x.get('pdf_url')]
+            if name=='su':urls.insert(0,'https://arxiv.org/pdf/2306.06240')
+            if name=='nitrogen':urls.insert(0,'https://journalsojs3.fe.up.pt/index.php/upjeng/article/download/2183-6493_001.002_0006/35/97')
+            for url in list(dict.fromkeys(urls)):
+             try:
+              blob=fetch(url)
+              if not blob.startswith(b'%PDF'):raise ValueError('not PDF '+blob[:30].decode(errors='replace'))
+              path='missing-sources/'+name+'.pdf';open(path,'wb').write(blob)
+              doc=fitz.open(stream=blob,filetype='pdf')
+              print('PDF SOURCE',name,url,len(blob),'pages',len(doc),flush=True)
+              print('PAGES',name,[(i,len(p.get_images(full=True)),p.get_text()[:80].replace('\n',' ')) for i,p in enumerate(doc)],flush=True)
+              break
+             except Exception as e:print('PDF ERROR',name,url,str(e)[:80],flush=True)
+           except Exception as e:print('OPENALEX ERROR',name,str(e),flush=True)
+          for name,url in {
+           'fiber':'https://academic.oup.com/mnras/article/536/1/266/7887830',
+           'shack':'https://link.springer.com/article/10.1007/s12596-012-0112-y',
+           'nitrogen':'https://journalsojs3.fe.up.pt/index.php/upjeng/article/view/2183-6493_001.002_0006'
+          }.items():
+           try:
+            text=fetch(url).decode(errors='replace')
+            open('missing-sources/'+name+'.html','w').write(text)
+            hits=re.findall(r'https?[^"\s<>]+(?:Fig\d+|fig\d+|figure\d+)[^"\s<>]*',text)
+            print('HTML FIGURE URLS',name,hits[:8],flush=True)
+           except Exception as e:print('HTML ERROR',name,str(e)[:100],flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: missing-paper-sources
+          path: missing-sources/
