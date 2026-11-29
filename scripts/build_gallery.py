@@ -144,6 +144,17 @@ def crop_figure(document, wanted=None):
             x0, x1 = 24, width * .51
         top = max(28, caption.y0 - min(290, page.rect.height * .44))
         bottom = caption.y0 - 5
+        # A long prose paragraph immediately before a figure is not part of
+        # its artwork. Keep short labels and axis text inside the crop.
+        for block in page.get_text('blocks'):
+            if len(block) < 5 or not isinstance(block[4], str):
+                continue
+            bounds = fitz.Rect(block[:4])
+            words = ' '.join(block[4].split())
+            if (top < bounds.y1 < bottom - 80 and len(words) > 190
+                    and bounds.x0 < x1 and bounds.x1 > x0
+                    and not re.match(r'^(?:Fig(?:ure)?\.?\s*\d+)', words)):
+                top = max(top, bounds.y1 + 5)
         if bottom - top < 100:
             continue
         clip = fitz.Rect(x0, top, x1, bottom) & page.rect
@@ -173,7 +184,7 @@ def save_thumb(image, path):
     image.save(path, 'WEBP', quality=78, method=6)
 
 
-def make_contact_sheet(papers):
+def make_contact_sheet(papers, offset=0, part=1):
     cell_w, cell_h = 340, 245
     cols = 3
     sheet = Image.new('RGB', (cols * cell_w, ((len(papers) + cols - 1) // cols) * cell_h), '#f3f2ed')
@@ -185,11 +196,11 @@ def make_contact_sheet(papers):
             im = Image.open(file).convert('RGB')
             im.thumbnail((320, 190))
             sheet.paste(im, (x + (cell_w-im.width)//2, y + (195-im.height)//2))
-        draw.text((x+10, y+198), f'{i+1:02d}  {paper["year"]}  {paper["title"][:37]}', fill='#172b32')
+        draw.text((x+10, y+198), f'{offset+i+1:02d}  {paper["year"]}  {paper["title"][:37]}', fill='#172b32')
         draw.text((x+10, y+219), (paper.get('figure') or 'NO FIGURE')[:50], fill='#48676c')
     out = io.BytesIO()
     sheet.save(out, format='JPEG', quality=55, optimize=True)
-    print('CONTACT_SHEET_BASE64:' + base64.b64encode(out.getvalue()).decode(), flush=True)
+    print(f'CONTACT_SHEET_{part:02d}_BASE64:' + base64.b64encode(out.getvalue()).decode(), flush=True)
 
 
 def main():
@@ -254,10 +265,13 @@ def main():
         final.append(paper)
         DATA.write_text(json.dumps(final, ensure_ascii=False, indent=2) + '\n')
         time.sleep(.12)
+    final.sort(key=lambda p: p.get('date') or str(p['year']), reverse=True)
+    DATA.write_text(json.dumps(final, ensure_ascii=False, indent=2) + '\n')
     print('SUMMARY:', len(final), 'papers,', sum(bool(x['image']) for x in final), 'figures,',
           sum(bool(x.get('doi')) for x in final), 'DOIs', flush=True)
     if args.contact_sheet:
-        make_contact_sheet(final)
+        for part, start in enumerate(range(0, len(final), 18), 1):
+            make_contact_sheet(final[start:start+18], start, part)
 
 
 if __name__ == '__main__':
