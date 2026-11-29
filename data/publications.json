@@ -20,12 +20,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/202661202",
     "id": "p002",
-    "figure": "Figure 1",
+    "figure": "Figure 7 · Mass and age constraints for α Cen",
     "image": "assets/publications/p002.webp",
     "pdf_source": "https://arxiv.org/pdf/2609.18868",
     "date": "2026-11-01",
     "url": "https://doi.org/10.1051/0004-6361/202661202",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Interferometric survey of stellar parameters: Towards homogeneous FGK stars parameters and surface-brightness color relation in the context of PLATO space mission",
@@ -34,12 +34,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/202661193",
     "id": "p013",
-    "figure": "Figure 1",
+    "figure": "Figure 4 · FGK-star parameter diagram",
     "image": "assets/publications/p013.webp",
     "pdf_source": "https://arxiv.org/pdf/2608.30557",
     "date": "2026-11-01",
     "url": "https://doi.org/10.1051/0004-6361/202661193",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "CHARA Array Observations of the Evolved Components in Symbiotic Star Systems",
@@ -48,12 +48,12 @@
     "venue": "The Astrophysical Journal",
     "doi": "10.3847/1538-4357/aea0d3",
     "id": "p014",
-    "figure": "Figure 1",
+    "figure": "Figure 3 · Symbiotic-star surface images",
     "image": "assets/publications/p014.webp",
     "pdf_source": "https://arxiv.org/pdf/2608.27546",
     "date": "2026-10-28",
     "url": "https://doi.org/10.3847/1538-4357/aea0d3",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "The Hot, Continuum-compact State of the Yellow Hypergiant V509 Cassiopeiae: CHARA Diameters, CO-band Angular-extension Constraints, and Companion Limits",
@@ -62,12 +62,12 @@
     "venue": "The Astrophysical Journal",
     "doi": "10.3847/1538-4357/aea08a",
     "id": "p003",
-    "figure": "Figure 1",
+    "figure": "Figure 2 · Wavelength-dependent diameter",
     "image": "assets/publications/p003.webp",
     "pdf_source": "https://arxiv.org/pdf/2608.28829",
     "date": "2026-10-12",
     "url": "https://doi.org/10.3847/1538-4357/aea08a",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "VLTI/PIONIER imaging of post-AGB binaries: An INSPIRING hunt for inner rim substructures in circumbinary discs",
@@ -76,12 +76,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/202558480",
     "id": "p005",
-    "figure": "Figure 1",
+    "figure": "Figure 3 · Reconstructed circumbinary disks",
     "image": "assets/publications/p005.webp",
     "pdf_source": "https://arxiv.org/pdf/2605.13445",
     "date": "2026-10-01",
     "url": "https://doi.org/10.1051/0004-6361/202558480",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Multi-chromatic observations of classical Cepheids using the CHARA Array interferometer: Surface brightness-colour relation, projection factor, and limb-darkening",
@@ -90,12 +90,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/202661662",
     "id": "p015",
-    "figure": "Figure 1",
+    "figure": "Figure 4 · δ Cep angular diameter and p factor",
     "image": "assets/publications/p015.webp",
     "pdf_source": "https://arxiv.org/pdf/2609.15804",
     "date": "2026-10-01",
     "url": "https://doi.org/10.1051/0004-6361/202661662",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Stellar interferometry with a K -band integrated optics beam combiner instrument at the CHARA Array – I. First on-sky fringes for CHARIOT",
@@ -104,12 +104,12 @@
     "venue": "Monthly Notices of the Royal Astronomical Society",
     "doi": "10.1093/mnras/stag1745",
     "id": "p006",
-    "figure": "Figure 1",
+    "figure": "Figure 1 · CHARIOT optical bench photograph",
     "image": "assets/publications/p006.webp",
     "pdf_source": "https://arxiv.org/pdf/2609.35194",
     "date": "2026-09-21",
     "url": "https://doi.org/10.1093/mnras/stag1745",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Empirical H - and K -band Limb Darkening for 31 CHARA Stars: A Near-infrared Benchmark for Stellar-Atmosphere Models",
@@ -132,12 +132,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/202660905",
     "id": "p007",
-    "figure": "Figure 1",
+    "figure": "Figure 5 · SPICA-VIS detector fringes",
     "image": "assets/publications/p007.webp",
     "pdf_source": "https://arxiv.org/pdf/2609.02406",
     "date": "2026-09-01",
     "url": "https://doi.org/10.1051/0004-6361/202660905",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Interferometric Survey of Stellar Parameters: Mass of the metallic A-type binary β Aur",
@@ -146,12 +146,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/202661076",
     "id": "p016",
-    "figure": "Figure 1",
+    "figure": "Figure 2 · β Aur visual orbit",
     "image": "assets/publications/p016.webp",
     "pdf_source": "https://arxiv.org/pdf/2609.03886",
     "date": "2026-09-01",
     "url": "https://doi.org/10.1051/0004-6361/202661076",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Visual Orbits of Spectroscopic Binaries with the CHARA Array. V. HD 210763 and HD 221950",
@@ -188,12 +188,12 @@
     "venue": "The Astrophysical Journal",
     "doi": "10.3847/1538-4357/ae5a38",
     "id": "p017",
-    "figure": "Figure 1",
+    "figure": "Figure 10 · ζ And stellar surface maps",
     "image": "assets/publications/p017.webp",
     "pdf_source": "https://arxiv.org/pdf/2603.18144",
     "date": "2026-05-04",
     "url": "https://doi.org/10.3847/1538-4357/ae5a38",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Detection and Astrometry of the Ba–Bb Subsystem in α Piscium: First Dual-field Interferometry at the CHARA Array",
@@ -202,12 +202,12 @@
     "venue": "The Astronomical Journal",
     "doi": "10.3847/1538-3881/ae505c",
     "id": "p009",
-    "figure": "Selected paper figure",
+    "figure": "Figure 2 · α Psc Ba–Bb orbit",
     "image": "assets/publications/p009.webp",
-    "pdf_source": "https://doi.org/10.3847/1538-3881/ae505c",
+    "pdf_source": "https://arxiv.org/pdf/2603.09489",
     "date": "2026-03-30",
     "url": "https://doi.org/10.3847/1538-3881/ae505c",
-    "method": "Author-selected figure"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "CHARA Array delay lines: upgrades, performance, and future directions",
@@ -230,12 +230,12 @@
     "venue": "The Astrophysical Journal",
     "doi": "10.3847/1538-4357/ae225f",
     "id": "p011",
-    "figure": "Figure 1",
+    "figure": "Figure 5 · MWC 340 binary and disk images",
     "image": "assets/publications/p011.webp",
     "pdf_source": "https://iopscience.iop.org/article/10.3847/1538-4357/ae225f/pdf",
     "date": "2026-02-02",
     "url": "https://doi.org/10.3847/1538-4357/ae225f",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Surprise Nondetection of Upsilon Andromedae b with MIRC-X and MYSTIC at the CHARA Array",
@@ -244,12 +244,12 @@
     "venue": "The Astronomical Journal",
     "doi": "10.3847/1538-3881/ae0ca9",
     "id": "p012",
-    "figure": "Figure 1",
+    "figure": "Figure 7 · υ And b contrast limits",
     "image": "assets/publications/p012.webp",
     "pdf_source": "https://arxiv.org/pdf/2510.16105",
     "date": "2025-12-11",
     "url": "https://doi.org/10.3847/1538-3881/ae0ca9",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Multiple outflows and delayed ejections revealed by early imaging of novae",
@@ -258,12 +258,12 @@
     "venue": "Nature Astronomy",
     "doi": "10.1038/s41550-025-02725-1",
     "id": "p018",
-    "figure": "Figure 1",
+    "figure": "Figure 1 · Nova V1674 Her CHARA images",
     "image": "assets/publications/p018.webp",
-    "pdf_source": "https://www.nature.com/articles/s41550-025-02725-1.pdf",
+    "pdf_source": "https://arxiv.org/pdf/2512.05220",
     "date": "2025-12-05",
     "url": "https://doi.org/10.1038/s41550-025-02725-1",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "The CHARA Array Polarization Model and Prospects for Spectropolarimetry",
@@ -286,12 +286,12 @@
     "venue": "The Astrophysical Journal",
     "doi": "10.3847/1538-4357/adf224",
     "id": "p021",
-    "figure": "Figure 1",
+    "figure": "Figure 8 · Atlas visual orbit",
     "image": "assets/publications/p021.webp",
     "pdf_source": "https://arxiv.org/pdf/2507.15933",
     "date": "2025-09-02",
     "url": "https://doi.org/10.3847/1538-4357/adf224",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "The Small Separation A-star Companion Population: Tentative Signatures of Enhanced Multiplicity with Primary Mass",
@@ -300,12 +300,12 @@
     "venue": "The Astrophysical Journal",
     "doi": "10.3847/1538-4357/adf3b1",
     "id": "p022",
-    "figure": "Figure 1",
+    "figure": "Figure 3 · A-star companion frequencies",
     "image": "assets/publications/p022.webp",
     "pdf_source": "https://iopscience.iop.org/article/10.3847/1538-4357/adf3b1/pdf",
     "date": "2025-08-25",
     "url": "https://doi.org/10.3847/1538-4357/adf3b1",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Precise Age for the Binary HD 21278 in the Young α Persei Cluster",
@@ -314,12 +314,12 @@
     "venue": "The Astrophysical Journal",
     "doi": "10.3847/1538-4357/ade0bb",
     "id": "p023",
-    "figure": "Figure 1",
+    "figure": "Figure 9 · HD 21278 age constraint",
     "image": "assets/publications/p023.webp",
     "pdf_source": "https://arxiv.org/pdf/2506.08241",
     "date": "2025-07-17",
     "url": "https://doi.org/10.3847/1538-4357/ade0bb",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "HD 143006: interferometric confirmation of misaligned protoplanetary disc with CHARA/MIRCX and VLTI/PIONIER",
@@ -328,12 +328,12 @@
     "venue": "Monthly Notices of the Royal Astronomical Society",
     "doi": "10.1093/mnras/staf1033",
     "id": "p025",
-    "figure": "Figure 1",
+    "figure": "Figure 8 · SPHERE and ALMA disk context images",
     "image": "assets/publications/p025.webp",
     "pdf_source": "https://arxiv.org/pdf/2506.19668",
     "date": "2025-06-27",
     "url": "https://doi.org/10.1093/mnras/staf1033",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "The Dynamic Inner Disk of a Planet-forming Star",
@@ -342,12 +342,12 @@
     "venue": "The Astronomical Journal",
     "doi": "10.3847/1538-3881/adcd68",
     "id": "p024",
-    "figure": "Figure 1",
+    "figure": "Figure 5 · HD 163296 inner disk images",
     "image": "assets/publications/p024.webp",
     "pdf_source": "https://arxiv.org/pdf/2504.12046",
     "date": "2025-05-19",
     "url": "https://doi.org/10.3847/1538-3881/adcd68",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Newborn Be star systems observed shortly after mass transfer",
@@ -356,12 +356,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/202347275",
     "id": "p026",
-    "figure": "Figure 1",
+    "figure": "Figure 3 · V742 Cas orbital solution",
     "image": "assets/publications/p026.webp",
     "pdf_source": "https://arxiv.org/pdf/2412.09720",
     "date": "2025-02-01",
     "url": "https://doi.org/10.1051/0004-6361/202347275",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "A Spectroscopic and Interferometric Study of W Serpentis Stars. I. Circumbinary Outflow in the Interacting Binary W Serpentis",
@@ -370,12 +370,12 @@
     "venue": "The Astrophysical Journal",
     "doi": "10.3847/1538-4357/ad82e7",
     "id": "p028",
-    "figure": "Figure 1",
+    "figure": "Figure 13 · W Ser reconstructed images",
     "image": "assets/publications/p028.webp",
     "pdf_source": "https://arxiv.org/pdf/2501.06982",
     "date": "2024-12-01",
     "url": "https://doi.org/10.3847/1538-4357/ad82e7",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Visual Orbits of Wolf–Rayet Stars. II. The Orbit of the Nitrogen-rich Wolf–Rayet Binary WR 138 Measured with the CHARA Array",
@@ -384,12 +384,12 @@
     "venue": "The Astrophysical Journal",
     "doi": "10.3847/1538-4357/ad9024",
     "id": "p033",
-    "figure": "Figure 1",
+    "figure": "Figure 2 · WR 138 visual orbit",
     "image": "assets/publications/p033.webp",
     "pdf_source": "https://arxiv.org/pdf/2411.01062",
     "date": "2024-12-01",
     "url": "https://doi.org/10.3847/1538-4357/ad9024",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Visual Orbits of Wolf–Rayet Stars. I. The Orbit of the Dust-producing Wolf–Rayet Binary WR 137 Measured with the CHARA Array",
@@ -427,12 +427,12 @@
     "venue": "The Astrophysical Journal",
     "doi": "10.3847/1538-4357/ad6b2b",
     "id": "p029",
-    "figure": "Figure 1",
+    "figure": "Figure 5 · ρ Cas H- and K-band images",
     "image": "assets/publications/p029.webp",
     "pdf_source": "https://arxiv.org/pdf/2408.02756",
     "date": "2024-10-01",
     "url": "https://doi.org/10.3847/1538-4357/ad6b2b",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Time Evolution Images of the Hypergiant RW Cephei during the Rebrightening Phase Following the Great Dimming",
@@ -455,12 +455,12 @@
     "venue": "The Astrophysical Journal",
     "doi": "10.3847/1538-4357/ad5e7d",
     "id": "p035",
-    "figure": "Figure 1",
+    "figure": "Figure 9 · AW Per orbital solution",
     "image": "assets/publications/p035.webp",
     "pdf_source": "https://arxiv.org/pdf/2406.17881",
     "date": "2024-09-01",
     "url": "https://doi.org/10.3847/1538-4357/ad5e7d",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "The Orbit and Dynamical Mass of Polaris: Observations with the CHARA Array",
@@ -469,12 +469,12 @@
     "venue": "The Astrophysical Journal",
     "doi": "10.3847/1538-4357/ad5e7a",
     "id": "p031",
-    "figure": "Figure 1",
+    "figure": "Figure 4 · Polaris surface images",
     "image": "assets/publications/p031.webp",
     "pdf_source": "https://arxiv.org/pdf/2407.09641",
     "date": "2024-08-01",
     "url": "https://doi.org/10.3847/1538-4357/ad5e7a",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Orbits and Dynamical Masses for Six Binary Systems in the Hyades Cluster",
@@ -497,12 +497,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/202347322",
     "id": "p039",
-    "figure": "Figure 1",
+    "figure": "Figure 21 · V838 Mon K-band reconstruction",
     "image": "assets/publications/p039.webp",
     "pdf_source": "https://arxiv.org/pdf/2306.17586",
     "date": "2024-06-01",
     "url": "https://doi.org/10.1051/0004-6361/202347322",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Vortex Fiber Nulling for Exoplanet Observations: First Direct Detection of M Dwarf Companions around HIP 21543, HIP 94666, and HIP 50319",
@@ -511,12 +511,12 @@
     "venue": "The Astrophysical Journal Letters",
     "doi": "10.3847/2041-8213/ad3619",
     "id": "p037",
-    "figure": "Figure 1",
+    "figure": "Figure 2 · Companion spectral detections",
     "image": "assets/publications/p037.webp",
     "pdf_source": "https://arxiv.org/pdf/2403.17295",
     "date": "2024-04-01",
     "url": "https://doi.org/10.3847/2041-8213/ad3619",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "The CHARA Array Interferometric Program on the Multiplicity of Classical Be Stars: New Detections and Orbits of Stripped Subdwarf Companions",
@@ -554,12 +554,12 @@
     "venue": "The Astrophysical Journal Letters",
     "doi": "10.3847/2041-8213/ad0730",
     "id": "p040",
-    "figure": "Figure 1",
+    "figure": "Figure 2 · AC Her polar disk geometry",
     "image": "assets/publications/p040.webp",
     "pdf_source": "https://arxiv.org/pdf/2310.19600",
     "date": "2023-11-01",
     "url": "https://doi.org/10.3847/2041-8213/ad0730",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "2023 Astrophotonics Roadmap: pathways to realizing multi-functional integrated astrophotonic instruments",
@@ -597,12 +597,12 @@
     "venue": "The Astronomical Journal",
     "doi": "10.3847/1538-3881/ace906",
     "id": "p042",
-    "figure": "Figure 1",
+    "figure": "Figure 3 · τ Cet activity periodograms",
     "image": "assets/publications/p042.webp",
     "pdf_source": "https://arxiv.org/pdf/2307.10394",
     "date": "2023-08-22",
     "url": "https://doi.org/10.3847/1538-3881/ace906",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "The Great Dimming of the Hypergiant Star RW Cephei: CHARA Array Images and Spectral Analysis",
@@ -625,12 +625,12 @@
     "venue": "The Astronomical Journal",
     "doi": "10.3847/1538-3881/accddb",
     "id": "p044",
-    "figure": "Figure 1",
+    "figure": "Figure 7 · 12 Com visual orbit",
     "image": "assets/publications/p044.webp",
     "pdf_source": "https://arxiv.org/pdf/2304.07397",
     "date": "2023-06-26",
     "url": "https://doi.org/10.3847/1538-3881/accddb",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "MYSTIC: a high angular resolution K-band imager at CHARA",
@@ -639,12 +639,12 @@
     "venue": "Journal of Astronomical Telescopes Instruments and Systems",
     "doi": "10.1117/1.JATIS.9.2.025006",
     "id": "p045",
-    "figure": "Figure 1",
+    "figure": "Figure 6 · MYSTIC dewar photograph",
     "image": "assets/publications/p045.webp",
     "pdf_source": "https://hal.science/hal-04966060v1/file/025006_1.pdf",
     "date": "2023-06-06",
     "url": "https://doi.org/10.1117/1.JATIS.9.2.025006",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Three-dimensional Orbit of AC Her Determined: Binary-induced Truncation Cannot Explain the Large Cavity in This Post-AGB Transition Disk",
@@ -667,12 +667,12 @@
     "venue": "The Astrophysical Journal",
     "doi": "10.3847/1538-4357/acb4ea",
     "id": "p047",
-    "figure": "Figure 1",
+    "figure": "Figure 9 · HD 190073 inner disk images",
     "image": "assets/publications/p047.webp",
     "pdf_source": "https://arxiv.org/pdf/2302.06500",
     "date": "2023-04-01",
     "url": "https://doi.org/10.3847/1538-4357/acb4ea",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Multiplicity of northern bright O-type stars with optical long baseline interferometry: Results of the pilot survey",
@@ -681,12 +681,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/202245364",
     "id": "p049",
-    "figure": "Figure 1",
+    "figure": "Figure 6 · O-star companion mass ratios",
     "image": "assets/publications/p049.webp",
     "pdf_source": "https://arxiv.org/pdf/2302.03168",
     "date": "2023-03-24",
     "url": "https://doi.org/10.1051/0004-6361/202245364",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "The Small Separation A-star Companion Population: First Results with CHARA/MIRC-X",
@@ -695,12 +695,12 @@
     "venue": "The Astrophysical Journal",
     "doi": "10.3847/1538-4357/aca1ad",
     "id": "p050",
-    "figure": "Figure 1",
+    "figure": "Figure 3 · A-star companion frequencies",
     "image": "assets/publications/p050.webp",
     "pdf_source": "https://arxiv.org/pdf/2211.01465",
     "date": "2022-12-01",
     "url": "https://doi.org/10.3847/1538-4357/aca1ad",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "The Orbits and Dynamical Masses of the Castor System",
@@ -737,12 +737,12 @@
     "venue": "The Astrophysical Journal",
     "doi": "10.3847/1538-4357/ac98b8",
     "id": "p054",
-    "figure": "Figure 1",
+    "figure": "Figure 4 · κ Dra astrometric orbit",
     "image": "assets/publications/p054.webp",
     "pdf_source": "https://arxiv.org/pdf/2210.03090",
     "date": "2022-11-01",
     "url": "https://doi.org/10.3847/1538-4357/ac98b8",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "ARMADA. II. Further Detections of Inner Companions to Intermediate-mass Binaries with Microarcsecond Astrometry at CHARA and VLTI",
@@ -751,12 +751,12 @@
     "venue": "The Astronomical Journal",
     "doi": "10.3847/1538-3881/ac8eae",
     "id": "p052",
-    "figure": "Figure 1",
+    "figure": "Figure 9 · ARMADA inner binary orbits",
     "image": "assets/publications/p052.webp",
     "pdf_source": "https://arxiv.org/pdf/2209.00669",
     "date": "2022-10-11",
     "url": "https://doi.org/10.3847/1538-3881/ac8eae",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Characterising the orbit and circumstellar environment of the high-mass binary MWC 166 A",
@@ -765,12 +765,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/202243957",
     "id": "p055",
-    "figure": "Figure 1",
+    "figure": "Figure 7 · MWC 166 A astrometric orbit",
     "image": "assets/publications/p055.webp",
     "pdf_source": "https://arxiv.org/pdf/2207.02836",
     "date": "2022-09-01",
     "url": "https://doi.org/10.1051/0004-6361/202243957",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "A detailed analysis of the Gl 486 planetary system",
@@ -779,12 +779,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.17615/wkr8-3703",
     "id": "p056",
-    "figure": "Figure 2",
+    "figure": "Figure 12 · Gl 486 b mass–radius context",
     "image": "assets/publications/p056.webp",
     "pdf_source": "https://arxiv.org/pdf/2206.09990",
     "date": "2022-09-01",
     "url": "https://doi.org/10.17615/wkr8-3703",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "The Interferometric Binary ϵ Cnc in Praesepe: Precise Masses and Age",
@@ -793,12 +793,12 @@
     "venue": "The Astronomical Journal",
     "doi": "10.3847/1538-3881/AC7329",
     "id": "p057",
-    "figure": "Figure 1",
+    "figure": "Figure 7 · ε Cnc visual orbit",
     "image": "assets/publications/p057.webp",
     "pdf_source": "https://arxiv.org/pdf/2205.10690",
     "date": "2022-07-05",
     "url": "https://doi.org/10.3847/1538-3881/AC7329",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Interferometric Detections of sdO Companions Orbiting Three Classical Be Stars",
@@ -835,12 +835,12 @@
     "venue": "The Astronomical Journal",
     "doi": "10.3847/1538-3881/AC3235",
     "id": "p060",
-    "figure": "Figure 1",
+    "figure": "Figure 3 · ε Eri light-curve surface reconstructions",
     "image": "assets/publications/p060.webp",
     "pdf_source": "https://arxiv.org/pdf/2110.10643",
     "date": "2021-12-16",
     "url": "https://doi.org/10.3847/1538-3881/AC3235",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "ν Gem: A Hierarchical Triple System with an Outer Be Star",
@@ -849,12 +849,12 @@
     "venue": "The Astrophysical Journal",
     "doi": "10.3847/1538-4357/ac062c",
     "id": "p061",
-    "figure": "Figure 1",
+    "figure": "Figure 5 · ν Gem triple-star orbits",
     "image": "assets/publications/p061.webp",
     "pdf_source": "https://iopscience.iop.org/article/10.3847/1538-4357/ac062c/pdf",
     "date": "2021-07-01",
     "url": "https://doi.org/10.3847/1538-4357/ac062c",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "A dusty veil shading Betelgeuse during its Great Dimming",
@@ -863,12 +863,12 @@
     "venue": "Nature",
     "doi": "10.1038/s41586-021-03546-8",
     "id": "p065",
-    "figure": "Figure 1",
+    "figure": "Figure 2 · Betelgeuse VLT/SPHERE images",
     "image": "assets/publications/p065.webp",
     "pdf_source": "https://arxiv.org/pdf/2201.10551",
     "date": "2021-06-16",
     "url": "https://doi.org/10.1038/s41586-021-03546-8",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "The orbit and stellar masses of the archetype colliding-wind binary WR 140",
@@ -877,12 +877,12 @@
     "venue": "Monthly Notices of the Royal Astronomical Society",
     "doi": "10.1093/mnras/stab1181",
     "id": "p064",
-    "figure": "Figure 1",
+    "figure": "Figure 3 · WR 140 visual orbit",
     "image": "assets/publications/p064.webp",
     "pdf_source": "https://arxiv.org/pdf/2101.10563",
     "date": "2021-04-30",
     "url": "https://doi.org/10.1093/mnras/stab1181",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "The First Dynamical Mass Determination of a Nitrogen-rich Wolf–Rayet Star Using a Combined Visual and Spectroscopic Orbit",
@@ -891,12 +891,12 @@
     "venue": "The Astrophysical Journal Letters",
     "doi": "10.3847/2041-8213/abd722",
     "id": "p062",
-    "figure": "Figure 1",
+    "figure": "Figure 2 · WR 133 visual orbit",
     "image": "assets/publications/p062.webp",
     "pdf_source": "https://arxiv.org/pdf/2101.04232",
     "date": "2021-02-01",
     "url": "https://doi.org/10.3847/2041-8213/abd722",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Viscous heating in the disk of the outbursting star FU Orionis",
@@ -905,12 +905,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/202039370",
     "id": "p066",
-    "figure": "Figure 1",
+    "figure": "Figure 6 · FU Ori disk temperature profile",
     "image": "assets/publications/p066.webp",
     "pdf_source": "https://arxiv.org/pdf/2011.07865",
     "date": "2021-02-01",
     "url": "https://doi.org/10.1051/0004-6361/202039370",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "ARMADA. I. Triple Companions Detected in B-type Binaries α Del and ν Gem",
@@ -919,12 +919,12 @@
     "venue": "The Astronomical Journal",
     "doi": "10.3847/1538-3881/abcf4e",
     "id": "p063",
-    "figure": "Figure 1",
+    "figure": "Figure 10 · α Del triple-star orbits",
     "image": "assets/publications/p063.webp",
     "pdf_source": "https://arxiv.org/pdf/2012.00778",
     "date": "2020-12-22",
     "url": "https://doi.org/10.3847/1538-3881/abcf4e",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "MIRC-X: A Highly Sensitive Six-telescope Interferometric Imager at the CHARA Array",
@@ -933,12 +933,12 @@
     "venue": "The Astronomical Journal",
     "doi": "10.3847/1538-3881/aba957",
     "id": "p067",
-    "figure": "Figure 1",
+    "figure": "Figure 2, MIRC-X instrument",
     "image": "assets/publications/p067.webp",
-    "pdf_source": "https://arxiv.org/pdf/2007.12320",
+    "pdf_source": "https://arxiv.org/abs/2007.12320",
     "date": "2020-09-10",
     "url": "https://doi.org/10.3847/1538-3881/aba957",
-    "method": "PDF crop"
+    "method": "Author-selected hardware photograph"
   },
   {
     "title": "A triple-star system with a misaligned and warped circumstellar disk shaped by disk tearing",
@@ -962,12 +962,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/202037832",
     "id": "p069",
-    "figure": "Figure 1",
+    "figure": "Figure 2 · CL Lac reconstructed stellar images",
     "image": "assets/publications/p069.webp",
     "pdf_source": "https://arxiv.org/pdf/2006.07318",
     "date": "2020-08-01",
     "url": "https://doi.org/10.1051/0004-6361/202037832",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Modeling the e-APD SAPHIRA/C-RED ONE camera at low flux level: An attempt to count photons in the near-infrared with the MIRC-X interferometric combiner",
@@ -976,12 +976,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/201935043",
     "id": "p070",
-    "figure": "Figure 1",
+    "figure": "Figure 1 · MIRC-X C-RED ONE camera",
     "image": "assets/publications/p070.webp",
     "pdf_source": "https://arxiv.org/pdf/1903.08444",
     "date": "2019-05-01",
     "url": "https://doi.org/10.1051/0004-6361/201935043",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "First direct detection of an exoplanet by optical interferometry: Astrometry and K -band spectroscopy of HR 8799 e",
@@ -990,12 +990,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/201935253",
     "id": "p071",
-    "figure": "Figure 1",
+    "figure": "Figure 2 · HR 8799 e astrometric orbit",
     "image": "assets/publications/p071.webp",
     "pdf_source": "https://arxiv.org/pdf/1903.11903",
     "date": "2019-03-01",
     "url": "https://doi.org/10.1051/0004-6361/201935253",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Multiple star systems in the Orion nebula",
@@ -1004,12 +1004,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/201833575",
     "id": "p076",
-    "figure": "Figure 1",
+    "figure": "Figure 3 · θ¹ Ori B group imaging",
     "image": "assets/publications/p076.webp",
     "pdf_source": "https://arxiv.org/pdf/1809.10376",
     "date": "2018-12-01",
     "url": "https://doi.org/10.1051/0004-6361/201833575",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "GRAVITY chromatic imaging of η Car’s core: Milliarcsecond resolution imaging of the wind-wind collision zone (Brγ, He I)",
@@ -1018,12 +1018,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/201832977",
     "id": "p072",
-    "figure": "Figure 1",
+    "figure": "Figure 6 · η Car Brγ channel maps",
     "image": "assets/publications/p072.webp",
     "pdf_source": "https://arxiv.org/pdf/1808.02141",
     "date": "2018-10-01",
     "url": "https://doi.org/10.1051/0004-6361/201832977",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Detection of the gravitational redshift in the orbit of the star S2 near the Galactic centre massive black hole",
@@ -1032,12 +1032,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/201833718",
     "id": "p073",
-    "figure": "Figure 1",
+    "figure": "Figure 2 · S2 orbit around Sgr A*",
     "image": "assets/publications/p073.webp",
     "pdf_source": "https://arxiv.org/pdf/1807.09409",
     "date": "2018-07-01",
     "url": "https://doi.org/10.1051/0004-6361/201833718",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Methods for multiple-telescope beam imaging and guiding in the near-infrared",
@@ -1046,12 +1046,12 @@
     "venue": "Monthly Notices of the Royal Astronomical Society",
     "doi": "10.1093/mnras/sty223",
     "id": "p074",
-    "figure": "Figure 1",
+    "figure": "Figure 7 · GRAVITY camera calibration images",
     "image": "assets/publications/p074.webp",
     "pdf_source": "https://arxiv.org/pdf/1801.10596",
     "date": "2018-02-27",
     "url": "https://doi.org/10.1093/mnras/sty223",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Peak-locking centroid bias in Shack–Hartmann wavefront sensing",
@@ -1060,12 +1060,12 @@
     "venue": "Monthly Notices of the Royal Astronomical Society",
     "doi": "10.1093/mnras/sty182",
     "id": "p075",
-    "figure": "Figure 1",
+    "figure": "Figure 2 · Shack–Hartmann spot images",
     "image": "assets/publications/p075.webp",
     "pdf_source": "https://arxiv.org/pdf/1801.06836",
     "date": "2018-01-24",
     "url": "https://doi.org/10.1093/mnras/sty182",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "The wind and the magnetospheric accretion onto the T Tauri star S Coronae Australis at sub-au resolution",
@@ -1074,12 +1074,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/201731058",
     "id": "p078",
-    "figure": "Figure 1",
+    "figure": "Figure 3 · S CrA Brγ line measurements",
     "image": "assets/publications/p078.webp",
     "pdf_source": "https://arxiv.org/pdf/1709.01348",
     "date": "2017-12-01",
     "url": "https://doi.org/10.1051/0004-6361/201731058",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Submilliarcsecond Optical Interferometry of the High-mass X-Ray Binary BP Cru with VLTI/GRAVITY",
@@ -1088,12 +1088,12 @@
     "venue": "The Astrophysical Journal",
     "doi": "10.3847/1538-4357/aa79f1",
     "id": "p079",
-    "figure": "Figure 1",
+    "figure": "Figure 9 · BP Cru Brγ centroid shifts",
     "image": "assets/publications/p079.webp",
     "pdf_source": "https://arxiv.org/pdf/1705.02351",
     "date": "2017-07-20",
     "url": "https://doi.org/10.3847/1538-4357/aa79f1",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "First light for GRAVITY: Phase referencing optical interferometry for the Very Large Telescope Interferometer",
@@ -1102,12 +1102,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/201730838",
     "id": "p080",
-    "figure": "Figure 1",
+    "figure": "Figure 2 · GRAVITY beam combiner photograph",
     "image": "assets/publications/p080.webp",
     "pdf_source": "https://arxiv.org/pdf/1705.02345",
     "date": "2017-06-01",
     "url": "https://doi.org/10.1051/0004-6361/201730838",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "Accretion-ejection morphology of the microquasar SS 433 resolved at sub-au scale",
@@ -1116,12 +1116,12 @@
     "venue": "Astronomy and Astrophysics",
     "doi": "10.1051/0004-6361/201731038",
     "id": "p081",
-    "figure": "Figure 1",
+    "figure": "Figure 2 · SS 433 Brγ interferometric signal",
     "image": "assets/publications/p081.webp",
     "pdf_source": "https://arxiv.org/pdf/1705.02359",
     "date": "2017-06-01",
     "url": "https://doi.org/10.1051/0004-6361/201731038",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "A High-mass Protobinary System with Spatially Resolved Circumstellar Accretion Disks and Circumbinary Disk*",
@@ -1130,12 +1130,12 @@
     "venue": "The Astrophysical Journal Letters",
     "doi": "10.3847/2041-8213/835/1/l5",
     "id": "p077",
-    "figure": "Figure 1",
+    "figure": "Figure 3 · IRAS 17216−3801 NACO images",
     "image": "assets/publications/p077.webp",
     "pdf_source": "https://arxiv.org/pdf/1612.07804",
     "date": "2017-01-16",
     "url": "https://doi.org/10.3847/2041-8213/835/1/l5",
-    "method": "PDF crop"
+    "method": "Editorial selection from paper"
   },
   {
     "title": "A Low Cost Auto-filling and Refrigeration Rate Regulated Liquid Nitrogen Controller for Near Infrared Instruments",

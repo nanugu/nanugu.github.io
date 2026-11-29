@@ -232,7 +232,13 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--limit', type=int, default=0)
     parser.add_argument('--contact-sheet', action='store_true')
+    parser.add_argument('--overwrite-curated', action='store_true',
+                        help='Replace editorial image choices with automatic first-figure crops')
     args = parser.parse_args()
+    if DATA.exists() and not args.overwrite_curated:
+        existing = json.loads(DATA.read_text())
+        if any(paper.get('method') == 'Editorial selection from paper' for paper in existing):
+            parser.error('Existing gallery has curated figures; pass --overwrite-curated to replace them')
     papers = json.loads(SEED.read_text())
     if args.limit:
         papers = papers[:args.limit]
