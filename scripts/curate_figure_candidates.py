@@ -21,6 +21,17 @@ ALT_SOURCES = {
     'p009': 'https://arxiv.org/pdf/2603.09489',
     'p018': 'https://arxiv.org/pdf/2512.05220',
 }
+MANUAL = {
+    # Correct figure selected; isolate the science or hardware panels.
+    'p016': (6, (35, 405, 295, 600), 'orbital solution'),
+    'p018': (14, (290, 70, 468, 325), 'nova V1674 Her CHARA image panels of Figure 1'),
+    'p045': (13, (120, 45, 485, 340), 'MYSTIC dewar photograph, Figure 8'),
+    'p060': (9, (135, 180, 520, 445), 'stellar surface maps of Figure 3'),
+    'p063': (17, (40, 435, 565, 692), 'α Del outer orbit in Figure 10'),
+    'p064': (6, (38, 472, 295, 672), 'WR 140 visual orbit'),
+    'p071': (3, (307, 205, 558, 370), 'HR 8799 e orbit'),
+    'p079': (12, (40, 48, 296, 365), 'BP Cru Brγ spectro-astrometric centroids'),
+}
 
 
 def preview_pages(paper_id, document):
@@ -100,12 +111,19 @@ def main():
                 preview_pages(paper_id, document)
                 print(paper_id, 'REVIEW', len(options), 'figures', flush=True)
             else:
-                item = next(f for f in options if f['figure'] == selected)
-                item['id'] = paper_id
-                previous = max([f['bbox'][3] for f in options
-                                if f['page'] == item['page'] and f['bbox'][1] < item['bbox'][1]] or [0])
-                page = document[item['page'] - 1]
-                clip, method = figure_clip(page, item, previous)
+                if paper_id in MANUAL:
+                    page_number, box, method = MANUAL[paper_id]
+                    page = document[page_number - 1]
+                    clip = fitz.Rect(box) & page.rect
+                    item = next((f for f in options if f['figure'] == selected),
+                                {'caption': f'Figure {selected}, {method}'})
+                else:
+                    item = next(f for f in options if f['figure'] == selected)
+                    item['id'] = paper_id
+                    previous = max([f['bbox'][3] for f in options
+                                    if f['page'] == item['page'] and f['bbox'][1] < item['bbox'][1]] or [0])
+                    page = document[item['page'] - 1]
+                    clip, method = figure_clip(page, item, previous)
                 pix = page.get_pixmap(matrix=fitz.Matrix(2.25, 2.25), clip=clip, alpha=False)
                 image = Image.open(io.BytesIO(pix.tobytes('png'))).convert('RGB')
                 ImageOps.pad(image, (1000, 680), color='white').save(
