@@ -35,6 +35,17 @@ FIGURE_OVERRIDES = {
     '10.3847/1538-4357/acd1e6': 'assets/ac-her-orbit-figure-2.png',
     '10.3847/1538-3881/aba957': 'assets/mirc-x-figure-2.webp',
 }
+# Source pages and crops for layouts where the automatic caption detector does
+# not isolate the figure. Coordinates are in PDF points.
+CURATED_FIGURES = {
+    '10.3847/1538-3881/ae0648': ('https://arxiv.org/pdf/2509.10451', 7, (50, 52, 580, 407), 'Figure 1, CHARA optical path'),
+    '10.1093/mnras/stae2522': ('https://chara.gsu.edu/files/2025Meeting/01_GIES.pdf', 19, (500, 145, 945, 455), 'CHARA meeting plot · Vega fringes'),
+    '10.3847/1538-4357/ad13ec': ('https://arxiv.org/pdf/2312.08252', 12, (45, 50, 570, 315), 'Figure 1, binary orbit'),
+    '10.1051/0004-6361/202245813': ('https://arxiv.org/pdf/2306.06240', 3, (52, 54, 300, 315), 'Figure 3, reconstructed MIRC-X image'),
+    '10.1126/science.aba4633': ('https://arxiv.org/pdf/2004.01204', 19, (66, 4, 1120, 1028), 'Figure 1, GW Orionis disk'),
+    '10.24840/2183-6493_001.002_0006': ('https://journalsojs3.fe.up.pt/index.php/upjeng/article/download/2183-6493_001.002_0006/35/97', 2, (75, 389, 520, 590), 'Figure 1, control system'),
+}
+SPRINGER_FIGURE = 'https://media.springernature.com/lw1200/springer-static/image/art%3A10.1007%2Fs12596-012-0112-y/MediaObjects/12596_2012_112_Fig4_HTML.gif'
 
 
 def request(url, limit=55_000_000):
@@ -184,6 +195,20 @@ def save_thumb(image, path):
     image.save(path, 'WEBP', quality=78, method=6)
 
 
+def curated_figure(doi):
+    if doi == '10.1007/s12596-012-0112-y':
+        return (Image.open(io.BytesIO(request(SPRINGER_FIGURE))).convert('RGB'),
+                'Figure 4, Shack–Hartmann spot pattern', 'Publisher figure image',
+                'https://link.springer.com/article/' + doi)
+    url, page_number, box, label = CURATED_FIGURES[doi]
+    document = fitz.open(stream=request(url), filetype='pdf')
+    pix = document[page_number].get_pixmap(matrix=fitz.Matrix(2, 2),
+                                           clip=fitz.Rect(box), alpha=False)
+    image = Image.open(io.BytesIO(pix.tobytes('png'))).convert('RGB')
+    method = 'Figure from CHARA science meeting' if doi == '10.1093/mnras/stae2522' else 'PDF figure crop'
+    return image, label, method, url
+
+
 def make_contact_sheet(papers, offset=0, part=1):
     cell_w, cell_h = 340, 245
     cols = 3
@@ -231,9 +256,14 @@ def main():
                 source = (work.get('primary_location') or {}).get('source') or {}
                 paper['venue'] = source.get('display_name') or paper['venue']
                 paper['date'] = work.get('publication_date') or seed.get('date')
+            # OpenAlex records the 2015 U.Porto article with a 2018 deposit date.
+            if paper['doi'] == '10.24840/2183-6493_001.002_0006':
+                paper['date'] = '2015-12-01'
             paper['url'] = ('https://doi.org/' + paper['doi']) if paper['doi'] else ('https://scholar.google.com/scholar?q=' + urllib.parse.quote(paper['title']))
             override = FIGURE_OVERRIDES.get((paper['doi'] or '').lower())
-            if override and (ROOT / override).is_file():
+            if (paper['doi'] or '').lower() in (*CURATED_FIGURES, '10.1007/s12596-012-0112-y'):
+                image, figure, method, paper['pdf_source'] = curated_figure(paper['doi'].lower())
+            elif override and (ROOT / override).is_file():
                 image = Image.open(ROOT / override)
                 figure = 'Selected paper figure'
                 paper['pdf_source'] = paper['url']

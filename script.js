@@ -1,5 +1,5 @@
 const projects = [
-  {year:2026,category:"science",title:"Proxima Centauri’s Angular Diameter Revisited",journal:"The Astrophysical Journal",summary:"A reanalysis of interferometric observations revises the measured angular diameter and radius of our nearest stellar neighbor.",url:"https://arxiv.org/abs/2610.33373",art:"disk"},
+  {year:2026,category:"science",title:"Proxima Centauri’s Angular Diameter Revisited",journal:"The Astronomical Journal",summary:"A reanalysis of interferometric observations revises the measured angular diameter and radius of our nearest stellar neighbor.",url:"https://arxiv.org/abs/2610.33373",art:"disk"},
   {year:2026,category:"science",title:"The Hot, Continuum-compact State of V509 Cassiopeiae",journal:"The Astrophysical Journal",summary:"CHARA diameters, CO-band angular-extension constraints, and companion limits for a yellow hypergiant.",url:"https://arxiv.org/abs/2608.28829",art:"halo"},
   {year:2026,category:"science",title:"Empirical H- and K-band Limb Darkening for 31 CHARA Stars",journal:"The Astronomical Journal",summary:"An empirical near-infrared benchmark reveals a stronger change between H and K than several atmosphere models predict.",url:"https://arxiv.org/abs/2607.24956",image:"assets/limb-darkening-figure-5.png",alt:"Measured H- and K-band limb-darkening coefficients for the CHARA sample compared with atmosphere models",credit:"Anugu et al. 2026 · Figure 5"},
   {year:2026,category:"science",title:"The Ba–Bb Subsystem in α Piscium: First Dual-field Interferometry at CHARA",journal:"The Astronomical Journal",summary:"Dual-field tracking and observation reveal the inner binary in the α Piscium system.",url:"https://arxiv.org/abs/2603.09489",image:"assets/chara-dual-field.webp",alt:"Dual-field CHARA schematic showing STST acquisition, MIRC-X tracking of A, MYSTIC observations of B, and differential optical path delay",credit:"CHARA dual-field scheme · supplied by N. Anugu",tallImage:true},
@@ -69,8 +69,66 @@ if (grid) {
     grid.querySelectorAll('.project-card').forEach(item => { item.hidden = filter !== 'all' && item.dataset.category !== filter; });
   }));
 }
-const list = document.querySelector('#publication-list');
-if (list) list.innerHTML = [...projects, ...additionalPublications].sort((a,b) => b.year - a.year).map(p => `<div class="publication-row"><span class="year">${p.year}</span><div><strong>${p.title}</strong><span class="journal">Anugu et al. · ${p.journal}</span></div><a href="${p.url}" target="_blank" rel="noopener noreferrer">Paper ↗</a></div>`).join('');
+const journalGallery = document.querySelector('#journal-gallery');
+if (journalGallery) {
+  fetch('data/publications.json')
+    .then(response => {
+      if (!response.ok) throw new Error('Publication data unavailable');
+      return response.json();
+    })
+    .then(papers => {
+      papers.sort((a, b) => (b.date || String(b.year)).localeCompare(a.date || String(a.year)));
+      document.querySelector('#journal-count').textContent = papers.length;
+      journalGallery.replaceChildren();
+      papers.forEach((paper, index) => {
+        const row = document.createElement('article');
+        row.className = 'journal-gallery-row';
+        const visual = document.createElement('a');
+        visual.className = 'journal-figure';
+        visual.href = paper.url;
+        visual.target = '_blank';
+        visual.rel = 'noopener noreferrer';
+        visual.setAttribute('aria-label', `Open paper: ${paper.title}`);
+        if (paper.image) {
+          const img = document.createElement('img');
+          img.src = paper.image;
+          img.alt = `${paper.figure || 'Figure'} illustrating ${paper.title}`;
+          img.loading = index < 2 ? 'eager' : 'lazy';
+          img.decoding = 'async';
+          visual.append(img);
+        } else {
+          const unavailable = document.createElement('span');
+          unavailable.className = 'figure-unavailable';
+          unavailable.textContent = 'Open article ↗';
+          visual.append(unavailable);
+        }
+        const info = document.createElement('div');
+        info.className = 'journal-details';
+        const meta = document.createElement('p');
+        meta.className = 'journal-meta';
+        meta.textContent = `${paper.year} · ${paper.venue || 'Journal article'}`;
+        const title = document.createElement('h2');
+        const link = document.createElement('a');
+        link.href = paper.url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = paper.title;
+        title.append(link);
+        const author = document.createElement('p');
+        author.className = 'journal-author';
+        author.textContent = paper.first_author ? `${paper.first_author} et al.` : 'Journal article';
+        const credit = document.createElement('small');
+        credit.className = 'journal-credit';
+        credit.textContent = paper.figure || 'Article source';
+        info.append(meta, title, author, credit);
+        row.append(visual, info);
+        journalGallery.append(row);
+      });
+    })
+    .catch(() => {
+      journalGallery.textContent = 'Publication list is temporarily unavailable. Browse the full record on SciXplorer or ORCID.';
+    });
+}
 document.querySelectorAll('[data-year]').forEach(el => { el.textContent = new Date().getFullYear(); });
 const menu = document.querySelector('.menu-button');
 const nav = document.querySelector('#site-nav');
