@@ -1,0 +1,40 @@
+name: Collect publication sources
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/collect-publications.yml"
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect public bibliographic sources
+        run: |
+          python - <<'PY'
+          import json, urllib.request, collections
+          urls = {
+            'orcid': 'https://pub.orcid.org/v3.0/0000-0002-2208-6541/works',
+            'openalex': 'https://api.openalex.org/authors/https://orcid.org/0000-0002-2208-6541',
+            'crossref': 'https://api.crossref.org/works/10.3847/1538-3881/ae505c',
+            'arxiv': 'https://arxiv.org/pdf/2603.09489',
+          }
+          for name,url in urls.items():
+            try:
+              req=urllib.request.Request(url,headers={'User-Agent':'nanugu-publications/1.0 (nanugu@gsu.edu)','Accept':'application/json'})
+              with urllib.request.urlopen(req,timeout=20) as res:
+                blob=res.read(1024*1024)
+                print(name,res.status,res.headers.get('content-type'),len(blob))
+                if name=='orcid':
+                  obj=json.loads(blob)
+                  groups=obj.get('group',[])
+                  print('ORCID groups:',len(groups))
+                  print('ORCID types:',dict(collections.Counter(s['publication-type'] for g in groups for s in g['work-summary'][:1])))
+                  for g in groups[:5]:
+                    s=g['work-summary'][0]
+                    print(s.get('publication-date'),s.get('title',{}).get('title',{}).get('value'),s.get('external-ids'))
+                if name=='openalex':
+                  obj=json.loads(blob);print('OpenAlex author:',obj.get('id'),obj.get('works_count'))
+            except Exception as e: print(name,'ERROR:',repr(e))
+          PY
