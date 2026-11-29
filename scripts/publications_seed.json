@@ -1,0 +1,749 @@
+[
+  {
+    "title": "Proxima Centauri’s Angular Diameter Revisited",
+    "year": 2026,
+    "first_author": "N Anugu",
+    "venue": "The Astronomical Journal 172 (6), 332",
+    "doi": "10.3847/1538-3881/aeb9d3",
+    "date": "2026-12-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Interferometric Survey of Stellar Parameters: Limb darkening study with the Pipeline for Interferometric Measurements of Stars",
+    "year": 2026,
+    "first_author": "N Ebrahimkutty",
+    "venue": "Astronomy & Astrophysics 715, A81",
+    "doi": "10.1051/0004-6361/202661202",
+    "date": "2026-11",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "The Hot, Continuum-compact State of the Yellow Hypergiant V509 Cassiopeiae: CHARA Diameters, CO-band Angular-extension Constraints, and Companion Limits",
+    "year": 2026,
+    "first_author": "N Anugu",
+    "venue": "The Astrophysical Journal 1010 (2), 128",
+    "doi": "10.3847/1538-4357/aea08a",
+    "date": "2026-10-20",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Empirical H- and K-band Limb Darkening for 31 CHARA Stars: A Near-infrared Benchmark for Stellar-Atmosphere Models",
+    "year": 2026,
+    "first_author": "N Anugu",
+    "venue": "The Astronomical Journal 172 (4), 214",
+    "doi": "10.3847/1538-3881/ae9878",
+    "date": "2026-10-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "VLTI/PIONIER imaging of post-AGB binaries",
+    "year": 2026,
+    "first_author": "",
+    "venue": "",
+    "doi": "10.1051/0004-6361/202558480",
+    "date": "2026-10",
+    "orcid_match": 1
+  },
+  {
+    "title": "Stellar interferometry with a K-band integrated optics beam combiner instrument at the CHARA Array – I. First on-sky fringes for CHARIOT",
+    "year": 2026,
+    "first_author": "AN Dinkelaker",
+    "venue": "Monthly Notices of the Royal Astronomical Society 552 (2), stag1745",
+    "doi": "10.1093/mnras/stag1745",
+    "date": "2026-09-25",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "CHARA/SPICA: The six-telescope visible combiner and near-infrared fringe tracker for the CHARA Array",
+    "year": 2026,
+    "first_author": "D Mourard",
+    "venue": "Astronomy & Astrophysics 713, A116",
+    "doi": "10.1051/0004-6361/202660905",
+    "date": "2026-09-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Pre-nova Observations of T CrB: A view from the CHARA Array",
+    "year": 2026,
+    "first_author": "R Norris",
+    "venue": "The Astrophysical Journal Letters 1004 (1), L13",
+    "doi": "10.3847/2041-8213/ae71d0",
+    "date": "2026-06-10",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Detection and Astrometry of the Ba–Bb Subsystem in α Piscium: First Dual-field Interferometry at the CHARA Array",
+    "year": 2026,
+    "first_author": "N Anugu",
+    "venue": "The Astronomical Journal 171 (4), 253",
+    "doi": "10.3847/1538-3881/ae505c",
+    "date": "2026-04-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "CHARA Array delay lines: upgrades, performance, and future directions",
+    "year": 2026,
+    "first_author": "N Anugu",
+    "venue": "Journal of Astronomical Telescopes, Instruments, and Systems 12 (1), 015008 …",
+    "doi": "10.1117/1.JATIS.12.1.015008",
+    "date": "2026-03-10",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Double Stars, Double Disks: Discovering the Young Companion of Herbig Be Star MWC 340",
+    "year": 2026,
+    "first_author": "N Ibrahim",
+    "venue": "The Astrophysical Journal 998 (1), 10",
+    "doi": "10.3847/1538-4357/ae225f",
+    "date": "2026-02-10",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Surprise Nondetection of Upsilon Andromedae b with MIRC-X and MYSTIC at the CHARA Array",
+    "year": 2026,
+    "first_author": "T Gardner",
+    "venue": "The Astronomical Journal 171 (1), 30",
+    "doi": "10.3847/1538-3881/ae0ca9",
+    "date": "2026-01-02",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Interferometric survey of stellar parameters: Towards homogeneous FGK stars parameters and surface-brightness color relation in the context of PLATO space mission",
+    "year": 2026,
+    "first_author": "RV Ibañez Bustos",
+    "venue": "Astronomy & Astrophysics 715, A27",
+    "doi": null,
+    "date": "2026",
+    "orcid_match": null
+  },
+  {
+    "title": "CHARA Array Observations of the Evolved Components in Symbiotic Star Systems",
+    "year": 2026,
+    "first_author": "TM Gaudin",
+    "venue": "The Astrophysical Journal 1011 (1), 105",
+    "doi": null,
+    "date": "2026",
+    "orcid_match": null
+  },
+  {
+    "title": "Multi-chromatic observations of classical Cepheids using the CHARA Array interferometer: Surface brightness-colour relation, projection factor, and limb-darkening",
+    "year": 2026,
+    "first_author": "MC Bailleul",
+    "venue": "Astronomy & Astrophysics 714, A383",
+    "doi": null,
+    "date": "2026",
+    "orcid_match": null
+  },
+  {
+    "title": "Interferometric Survey of Stellar Parameters: Mass of the metallic A-type binary β Aur",
+    "year": 2026,
+    "first_author": "J Jonák",
+    "venue": "Astronomy & Astrophysics 713, A115",
+    "doi": null,
+    "date": "2026",
+    "orcid_match": null
+  },
+  {
+    "title": "Interferometric Images of the Starspot Evolution of ζ Andromedae",
+    "year": 2026,
+    "first_author": "RM Roettenbacher",
+    "venue": "The Astrophysical Journal 1002 (2), 139",
+    "doi": null,
+    "date": "2026",
+    "orcid_match": null
+  },
+  {
+    "title": "Multiple outflows and delayed ejections revealed by early imaging of novae",
+    "year": 2026,
+    "first_author": "E Aydi",
+    "venue": "Nature Astronomy 10 (2), 271-280",
+    "doi": "10.1038/s41550-025-02725-1",
+    "date": "2025-12",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Visual Orbits of Spectroscopic Binaries with the CHARA Array. V. HD 210763 and HD 221950",
+    "year": 2026,
+    "first_author": "KV Lester",
+    "venue": "The Astronomical Journal 172 (3), 186",
+    "doi": null,
+    "date": "2022",
+    "orcid_match": 0.82
+  },
+  {
+    "title": "The CHARA Array Polarization Model and Prospects for Spectropolarimetry",
+    "year": 2025,
+    "first_author": "L Shuai",
+    "venue": "The Astronomical Journal 170 (6), 344",
+    "doi": "10.3847/1538-3881/ae0648",
+    "date": "2025-12-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Orbital and Physical Properties of the Pleiades Binary 27 Tau (Atlas)",
+    "year": 2025,
+    "first_author": "G Torres",
+    "venue": "The Astrophysical Journal 990 (2), 107",
+    "doi": "10.3847/1538-4357/adf224",
+    "date": "2025-09-10",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "The Small Separation A-star Companion Population: Tentative Signatures of Enhanced Multiplicity with Primary Mass",
+    "year": 2025,
+    "first_author": "M De Furio",
+    "venue": "The Astrophysical Journal 990 (1), 54",
+    "doi": "10.3847/1538-4357/adf3b1",
+    "date": "2025-09-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Precise Age for the Binary HD 21278 in the Young α Persei Cluster",
+    "year": 2025,
+    "first_author": "CA Danner",
+    "venue": "The Astrophysical Journal 988 (1), 113",
+    "doi": "10.3847/1538-4357/ade0bb",
+    "date": "2025-07-20",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "The dynamic inner disk of a planet-forming star",
+    "year": 2025,
+    "first_author": "BR Setterholm",
+    "venue": "The Astronomical Journal 169 (6), 318",
+    "doi": "10.3847/1538-3881/adcd68",
+    "date": "2025-06-02",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "HD 143006: interferometric confirmation of misaligned protoplanetary disc with CHARA/MIRCX and VLTI/PIONIER",
+    "year": 2025,
+    "first_author": "I Codron",
+    "venue": "Monthly Notices of the Royal Astronomical Society 541 (2), 1600-1612",
+    "doi": null,
+    "date": "2025",
+    "orcid_match": null
+  },
+  {
+    "title": "Newborn Be star systems observed shortly after mass transfer",
+    "year": 2025,
+    "first_author": "T Rivinius",
+    "venue": "Astronomy & Astrophysics 694, A172",
+    "doi": null,
+    "date": "2025",
+    "orcid_match": null
+  },
+  {
+    "title": "First on-sky interference fringes at 810 nm with the CHARA array using servo controlled hectometric outdoor fibre links",
+    "year": 2025,
+    "first_author": "J Magri",
+    "venue": "Monthly Notices of the Royal Astronomical Society 536 (1), 266-273",
+    "doi": null,
+    "date": "2025",
+    "orcid_match": null
+  },
+  {
+    "title": "A Spectroscopic and Interferometric Study of W Serpentis Stars. I. Circumbinary Outflow in the Interacting Binary W Serpentis",
+    "year": 2024,
+    "first_author": "K Shepard",
+    "venue": "The Astrophysical Journal 977 (2), 236",
+    "doi": "10.3847/1538-4357/ad82e7",
+    "date": "2024-12-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "CHARA Near-infrared Imaging of the Yellow Hypergiant Star ρ Cassiopeiae: Convection Cells and Circumstellar Envelope",
+    "year": 2024,
+    "first_author": "N Anugu",
+    "venue": "The Astrophysical Journal 974 (1), 113",
+    "doi": "10.3847/1538-4357/ad6b2b",
+    "date": "2024-10-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Time evolution images of the hypergiant RW Cephei during the rebrightening phase following the great dimming",
+    "year": 2024,
+    "first_author": "N Anugu",
+    "venue": "The Astrophysical Journal Letters 973 (1), L5",
+    "doi": "10.3847/2041-8213/ad736c",
+    "date": "2024-09-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "The orbit and dynamical mass of Polaris: observations with the CHARA Array",
+    "year": 2024,
+    "first_author": "NR Evans",
+    "venue": "The Astrophysical Journal 971 (2), 190",
+    "doi": "10.3847/1538-4357/ad5e7a",
+    "date": "2024-08-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "The CHARA array interferometric program on the multiplicity of classical Be stars: new detections and orbits of stripped subdwarf companions",
+    "year": 2024,
+    "first_author": "R Klement",
+    "venue": "The Astrophysical Journal 962 (1), 70",
+    "doi": "10.3847/1538-4357/ad13ec",
+    "date": "2024-02-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Visual Orbits of Wolf–Rayet Stars. II. The Orbit of the Nitrogen-rich Wolf–Rayet Binary WR 138 Measured with the CHARA Array",
+    "year": 2024,
+    "first_author": "A Holdsworth",
+    "venue": "The Astrophysical Journal 977 (2), 185",
+    "doi": null,
+    "date": "2024",
+    "orcid_match": null
+  },
+  {
+    "title": "Visual Orbits of Wolf–Rayet Stars. I. The Orbit of the Dust-producing Wolf–Rayet Binary WR 137 Measured with the CHARA Array",
+    "year": 2024,
+    "first_author": "ND Richardson",
+    "venue": "The Astrophysical Journal 977 (1), 78",
+    "doi": null,
+    "date": "2024",
+    "orcid_match": null
+  },
+  {
+    "title": "The Orbit and Mass of the Cepheid AW Per",
+    "year": 2024,
+    "first_author": "NR Evans",
+    "venue": "The Astrophysical Journal 972 (2), 145",
+    "doi": null,
+    "date": "2024",
+    "orcid_match": null
+  },
+  {
+    "title": "Orbits and Dynamical Masses for Six Binary Systems in the Hyades Cluster",
+    "year": 2024,
+    "first_author": "G Torres",
+    "venue": "The Astrophysical Journal 971 (1), 31",
+    "doi": null,
+    "date": "2024",
+    "orcid_match": null
+  },
+  {
+    "title": "Vortex fiber nulling for exoplanet observations: first direct detection of M dwarf companions around HIP 21543, HIP 94666, and HIP 50319",
+    "year": 2024,
+    "first_author": "D Echeverri",
+    "venue": "The Astrophysical Journal Letters 965 (2), L15",
+    "doi": null,
+    "date": "2024",
+    "orcid_match": null
+  },
+  {
+    "title": "Orbits and dynamical masses for the active Hyades multiple system HD 284163",
+    "year": 2024,
+    "first_author": "G Torres",
+    "venue": "Monthly Notices of the Royal Astronomical Society 527 (3), 8907-8920",
+    "doi": "10.1093/mnras/stad3803",
+    "date": "2023-11-27",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Reconstructing the near-to mid-infrared environment in the stellar merger remnant V838 Monocerotis",
+    "year": 2024,
+    "first_author": "MZ Mobeen",
+    "venue": "Astronomy & Astrophysics 686, A260",
+    "doi": "10.1051/0004-6361/202347322",
+    "date": "2023",
+    "orcid_match": 0.96
+  },
+  {
+    "title": "AC Her: Evidence of the first polar circumbinary planet",
+    "year": 2023,
+    "first_author": "RG Martin",
+    "venue": "The Astrophysical Journal Letters 957 (2), L28",
+    "doi": "10.3847/2041-8213/ad0730",
+    "date": "2023-11-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "2023 Astrophotonics Roadmap: pathways to realizing multi-functional integrated astrophotonic instruments",
+    "year": 2023,
+    "first_author": "",
+    "venue": "",
+    "doi": "10.1088/2515-7647/ace869",
+    "date": "2023-10-01",
+    "orcid_match": 1
+  },
+  {
+    "title": "Refining the Stellar Parameters of τ Ceti: a Pole-on Solar Analog",
+    "year": 2023,
+    "first_author": "M Korolik",
+    "venue": "The Astronomical Journal 166 (3), 123",
+    "doi": "10.3847/1538-3881/ace906",
+    "date": "2023-09-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "The great dimming of the hypergiant star RW Cephei: CHARA Array images and spectral analysis",
+    "year": 2023,
+    "first_author": "N Anugu",
+    "venue": "The Astronomical Journal 166 (2), 78",
+    "doi": "10.3847/1538-3881/ace59d",
+    "date": "2023-08-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Precise Age for the Binary Star System 12 Com in the Coma Berenices Cluster",
+    "year": 2023,
+    "first_author": "R Lam",
+    "venue": "The Astronomical Journal 166 (1), 29",
+    "doi": "10.3847/1538-3881/accddb",
+    "date": "2023-07-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "MYSTIC: a high angular resolution K-band imager at CHARA",
+    "year": 2023,
+    "first_author": "BR Setterholm",
+    "venue": "Journal of Astronomical Telescopes, Instruments, and Systems 9 (2), 025006 …",
+    "doi": "10.1117/1.JATIS.9.2.025006",
+    "date": "2023-06-06",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Three-dimensional orbit of AC Her determined: Binary-induced truncation cannot explain the large cavity in this post-AGB transition disk",
+    "year": 2023,
+    "first_author": "N Anugu",
+    "venue": "The Astrophysical Journal 950 (2), 149",
+    "doi": "10.3847/1538-4357/acd1e6",
+    "date": "2023-06-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Imaging the inner astronomical unit of the Herbig Be star HD 190073",
+    "year": 2023,
+    "first_author": "N Ibrahim",
+    "venue": "The Astrophysical Journal 947 (2), 68",
+    "doi": "10.3847/1538-4357/acb4ea",
+    "date": "2023-04-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Imaging the warped dusty disk wind environment of SU Aurigae with MIRC-X",
+    "year": 2023,
+    "first_author": "A Labdon",
+    "venue": "Astronomy & Astrophysics 678, A6",
+    "doi": null,
+    "date": "2023",
+    "orcid_match": null
+  },
+  {
+    "title": "Multiplicity of northern bright O-type stars with optical long baseline interferometry: Results of the pilot survey",
+    "year": 2023,
+    "first_author": "C Lanthermann",
+    "venue": "Astronomy & Astrophysics 672, A6",
+    "doi": "10.1051/0004-6361/202245364",
+    "date": "2023",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "The Small Separation A-star Companion Population: First Results with CHARA/MIRC-X",
+    "year": 2022,
+    "first_author": "M De Furio",
+    "venue": "The Astrophysical Journal 941 (2), 118",
+    "doi": "10.3847/1538-4357/aca1ad",
+    "date": "2022-12-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "The orbits and dynamical masses of the castor system",
+    "year": 2022,
+    "first_author": "G Torres",
+    "venue": "The Astrophysical Journal 941 (1), 8",
+    "doi": "10.3847/1538-4357/ac9d8d",
+    "date": "2022-12-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "ARMADA. II. further detections of inner companions to intermediate-mass binaries with microarcsecond astrometry at CHARA and VLTI",
+    "year": 2022,
+    "first_author": "T Gardner",
+    "venue": "The Astronomical Journal 164 (5), 184",
+    "doi": "10.3847/1538-3881/ac8eae",
+    "date": "2022-11-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Visual orbits of spectroscopic binaries with the CHARA array. IV. HD 61859, HD 89822, HD 109510, and HD 191692",
+    "year": 2022,
+    "first_author": "KV Lester",
+    "venue": "The Astronomical Journal 164 (6), 228",
+    "doi": null,
+    "date": "2022",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Dynamical Masses of the Primary Be Star and Secondary sdB Star in the Single-lined Binary κ Dra (B6 IIIe)",
+    "year": 2022,
+    "first_author": "R Klement",
+    "venue": "The Astrophysical Journal 940 (1), 86",
+    "doi": null,
+    "date": "2022",
+    "orcid_match": null
+  },
+  {
+    "title": "Characterising the orbit and circumstellar environment of the high-mass binary MWC 166 A",
+    "year": 2022,
+    "first_author": "SA Zarrilli",
+    "venue": "Astronomy & Astrophysics 665, A146",
+    "doi": null,
+    "date": "2022",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "A detailed analysis of the Gl 486 planetary system",
+    "year": 2022,
+    "first_author": "JA Caballero",
+    "venue": "Astronomy & Astrophysics 665, A120",
+    "doi": "10.17615/wkr8-3703",
+    "date": "2022",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "The Interferometric Binary ϵ Cnc in Praesepe: Precise Masses and Age",
+    "year": 2022,
+    "first_author": "LM Morales",
+    "venue": "The Astronomical Journal 164 (2), 34",
+    "doi": "10.3847/1538-3881/AC7329",
+    "date": "2022",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Scattering and sublimation: a multiscale view of µm-sized dust in the inclined disc of HD 145718",
+    "year": 2022,
+    "first_author": "CL Davies",
+    "venue": "Monthly Notices of the Royal Astronomical Society 511 (2), 2434-2452",
+    "doi": "10.1093/mnras/stac149",
+    "date": "2022",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Interferometric detections of sdO companions orbiting three classical Be stars",
+    "year": 2022,
+    "first_author": "R Klement",
+    "venue": "The Astrophysical Journal 926 (2), 213",
+    "doi": null,
+    "date": "2022",
+    "orcid_match": null
+  },
+  {
+    "title": "EXPRES. III. Revealing the Stellar Activity Radial Velocity Signature of ϵ Eridani with Photometry and Interferometry",
+    "year": 2022,
+    "first_author": "RM Roettenbacher",
+    "venue": "The Astronomical Journal 163 (1), 19",
+    "doi": "10.3847/1538-3881/AC3235",
+    "date": "2022",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "ν Gem: A Hierarchical Triple System with an Outer Be Star",
+    "year": 2021,
+    "first_author": "R Klement",
+    "venue": "The Astrophysical Journal 916 (1), 24",
+    "doi": "10.3847/1538-4357/ac062c",
+    "date": "2021-07-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "The First Dynamical Mass Determination of a Nitrogen-rich Wolf–Rayet Star Using a Combined Visual and Spectroscopic Orbit",
+    "year": 2021,
+    "first_author": "",
+    "venue": "",
+    "doi": "10.3847/2041-8213/abd722",
+    "date": "2021-02-01",
+    "orcid_match": 1
+  },
+  {
+    "title": "ARMADA. I. Triple Companions Detected in B-type Binaries α Del and ν Gem",
+    "year": 2021,
+    "first_author": "T Gardner",
+    "venue": "The Astronomical Journal 161 (1), 40",
+    "doi": "10.3847/1538-3881/abcf4e",
+    "date": "2021-01-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "The orbit and stellar masses of the archetype colliding-wind binary WR 140",
+    "year": 2021,
+    "first_author": "JD Thomas",
+    "venue": "Monthly Notices of the Royal Astronomical Society 504 (4), 5221-5230",
+    "doi": null,
+    "date": "2021",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "A dusty veil shading Betelgeuse during its Great Dimming",
+    "year": 2021,
+    "first_author": "M Montargès",
+    "venue": "Nature 594 (7863), 365-368",
+    "doi": null,
+    "date": "2021",
+    "orcid_match": null
+  },
+  {
+    "title": "Viscous heating in the disk of the outbursting star FU Orionis",
+    "year": 2021,
+    "first_author": "A Labdon",
+    "venue": "Astronomy & Astrophysics 646, A102",
+    "doi": "10.1051/0004-6361/202039370",
+    "date": "2021",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "MIRC-X: a highly sensitive six-telescope interferometric imager at the CHARA array",
+    "year": 2020,
+    "first_author": "N Anugu",
+    "venue": "The Astronomical Journal 160 (4), 158",
+    "doi": "10.3847/1538-3881/aba957",
+    "date": "2020-10-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "A triple-star system with a misaligned and warped circumstellar disk shaped by disk tearing",
+    "year": 2020,
+    "first_author": "S Kraus",
+    "venue": "Science 369 (6508), 1233-1238",
+    "doi": null,
+    "date": "2020",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Optical interferometry and Gaia measurement uncertainties reveal the physics of asymptotic giant branch stars",
+    "year": 2020,
+    "first_author": "A Chiavassa",
+    "venue": "Astronomy & Astrophysics 640, A23",
+    "doi": "10.1051/0004-6361/202037832",
+    "date": "2020",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Modeling the e-APD SAPHIRA/C-RED ONE camera at low flux level: An attempt to count photons in the near-infrared with the MIRC-X interferometric combiner",
+    "year": 2019,
+    "first_author": "C Lanthermann",
+    "venue": "Astronomy & Astrophysics 625, A38",
+    "doi": null,
+    "date": "2019",
+    "orcid_match": null
+  },
+  {
+    "title": "First direct detection of an exoplanet by optical interferometry: Astrometry and K-band",
+    "year": 2019,
+    "first_author": "spectroscopy of HR 8799 e",
+    "venue": "Astronomy & Astrophysics 623, L11",
+    "doi": null,
+    "date": "2019",
+    "orcid_match": null
+  },
+  {
+    "title": "GRAVITY chromatic imaging of η Car’s core: Milliarcsecond resolution imaging of the wind-wind collision zone (Brγ, He I)",
+    "year": 2018,
+    "first_author": "Gravity Collaboration",
+    "venue": "Astronomy & Astrophysics 618, A125",
+    "doi": "10.1051/0004-6361/201832977",
+    "date": "2018",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Detection of the gravitational redshift in the orbit of the star S2 near the Galactic centre massive black hole",
+    "year": 2018,
+    "first_author": "Gravity Collaboration",
+    "venue": "Astronomy & Astrophysics 615, L15",
+    "doi": "10.1051/0004-6361/201833718",
+    "date": "2018",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Methods for multiple-telescope beam imaging and guiding in the near-infrared",
+    "year": 2018,
+    "first_author": "N Anugu",
+    "venue": "Monthly Notices of the Royal Astronomical Society 476 (1), 459-469",
+    "doi": null,
+    "date": "2018",
+    "orcid_match": null
+  },
+  {
+    "title": "Peak-locking centroid bias in Shack–Hartmann wavefront sensing",
+    "year": 2018,
+    "first_author": "N Anugu",
+    "venue": "Monthly Notices of the Royal Astronomical Society 476 (1), 300-306",
+    "doi": "10.1093/mnras/sty182",
+    "date": "2018",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Multiple star systems in the Orion nebula",
+    "year": 2018,
+    "first_author": "",
+    "venue": "",
+    "doi": "10.1051/0004-6361/201833575",
+    "date": "2018",
+    "orcid_match": 1
+  },
+  {
+    "title": "A high-mass protobinary system with spatially resolved circumstellar accretion disks and circumbinary disk",
+    "year": 2017,
+    "first_author": "S Kraus",
+    "venue": "The Astrophysical Journal Letters 835 (1), L5",
+    "doi": "10.3847/2041-8213/835/1/l5",
+    "date": "2017-01",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "The wind and the magnetospheric accretion onto the T Tauri star S Coronae Australis at sub-au resolution",
+    "year": 2017,
+    "first_author": "Gravity Collaboration",
+    "venue": "Astronomy & Astrophysics 608, A78",
+    "doi": "10.1051/0004-6361/201731058",
+    "date": "2017",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Submilliarcsecond optical interferometry of the high-mass X-ray binary BP Cru with VLTI/GRAVITY",
+    "year": 2017,
+    "first_author": "I Waisberg",
+    "venue": "The Astrophysical Journal 844 (1), 72",
+    "doi": "10.3847/1538-4357/aa79f1",
+    "date": "2017",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "First light for GRAVITY: Phase referencing optical interferometry for the Very Large Telescope Interferometer",
+    "year": 2017,
+    "first_author": "Gravity Collaboration",
+    "venue": "Astronomy & Astrophysics 602, A94",
+    "doi": "10.1051/0004-6361/201730838",
+    "date": "2017",
+    "orcid_match": 1.0
+  },
+  {
+    "title": "Accretion-ejection morphology of the microquasar SS 433 resolved at sub-au scale",
+    "year": 2017,
+    "first_author": "",
+    "venue": "",
+    "doi": "10.1051/0004-6361/201731038",
+    "date": "2017",
+    "orcid_match": 1
+  },
+  {
+    "title": "A low cost auto-filling and refrigeration rate regulated liquid nitrogen controller for near infrared instruments",
+    "year": 2015,
+    "first_author": "",
+    "venue": "",
+    "doi": null,
+    "date": "2015-12-01",
+    "orcid_match": 1
+  },
+  {
+    "title": "Study of atmospheric turbulence with Shack Hartmann wavefront sensor",
+    "year": 2013,
+    "first_author": "",
+    "venue": "",
+    "doi": "10.1007/s12596-012-0112-y",
+    "date": "2013",
+    "orcid_match": 1
+  }
+]
