@@ -24,6 +24,7 @@
 .gallery-grid .project-visual.image-unavailable .image-credit{display:none}
 .gallery-grid .project-visual img[src$="rw-cep-rebrightening.png"]{object-fit:contain;background:#080708}
 .gallery-grid .project-visual img[src$="limb-darkening-figure-5.png"],.gallery-grid .project-visual img[src$="ac-her-orbit-figure-2.png"]{object-fit:contain;background:#fff}
+.gallery-grid .project-visual img[src$="p003.webp"],.gallery-grid .project-visual img[src$="p074.webp"]{object-fit:contain;background:#fff}
 .gallery-grid .project-visual:hover img,.gallery-grid .project-visual:focus-visible img{transform:scale(1.04)}
 .gallery-grid .project-visual--tall img{object-position:center top}
 .gallery-grid .project-visual--wide img{object-fit:cover}
@@ -34,8 +35,6 @@
 .gallery-grid .project-info h3 a:hover{color:#367875}
 .gallery-grid .project-info h3 span{font-family:system-ui,sans-serif;font-size:.83rem;vertical-align:.12em;color:#52817c}
 .gallery-grid .project-info p:not(.card-kicker){font-size:.88rem;line-height:1.43;margin:0;color:#58696d}
-.visual-research .filters{margin:0 0 20px}
-.visual-research .filters button{padding:6px 13px;font-size:.72rem}
 .quick-links{display:flex;gap:28px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px;padding-bottom:52px}
 .quick-links a{font-size:.79rem;font-weight:700;border-bottom:1px solid #80a6a1;padding-bottom:4px}
 .quick-links a:hover{color:#367875}

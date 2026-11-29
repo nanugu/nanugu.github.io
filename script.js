@@ -1,6 +1,6 @@
 const projects = [
   {year:2026,category:"science",title:"Proxima Centauri’s Angular Diameter Revisited",journal:"The Astronomical Journal",summary:"A reanalysis of interferometric observations revises the measured angular diameter and radius of our nearest stellar neighbor.",url:"https://arxiv.org/abs/2610.33373",art:"disk"},
-  {year:2026,category:"science",title:"The Hot, Continuum-compact State of V509 Cassiopeiae",journal:"The Astrophysical Journal",summary:"CHARA diameters, CO-band angular-extension constraints, and companion limits for a yellow hypergiant.",url:"https://arxiv.org/abs/2608.28829",art:"halo"},
+  {year:2026,category:"science",title:"The Hot, Continuum-compact State of V509 Cassiopeiae",journal:"The Astrophysical Journal",summary:"CHARA diameters, CO-band angular-extension constraints, and companion limits for a yellow hypergiant.",url:"https://arxiv.org/abs/2608.28829",image:"assets/publications/p003.webp",alt:"Figure 2: measured angular diameter of V509 Cassiopeiae across H- and K-band wavelengths",credit:"Anugu et al. 2026 · Figure 2"},
   {year:2026,category:"science",title:"Empirical H- and K-band Limb Darkening for 31 CHARA Stars",journal:"The Astronomical Journal",summary:"An empirical near-infrared benchmark reveals a stronger change between H and K than several atmosphere models predict.",url:"https://arxiv.org/abs/2607.24956",image:"assets/limb-darkening-figure-5.png",alt:"Measured H- and K-band limb-darkening coefficients for the CHARA sample compared with atmosphere models",credit:"Anugu et al. 2026 · Figure 5"},
   {year:2026,category:"science",title:"The Ba–Bb Subsystem in α Piscium: First Dual-field Interferometry at CHARA",journal:"The Astronomical Journal",summary:"Dual-field tracking and observation reveal the inner binary in the α Piscium system.",url:"https://arxiv.org/abs/2603.09489",image:"assets/chara-dual-field.webp",alt:"Dual-field CHARA schematic showing STST acquisition, MIRC-X tracking of A, MYSTIC observations of B, and differential optical path delay",credit:"CHARA dual-field scheme · supplied by N. Anugu",tallImage:true},
   {year:2026,category:"instrumentation",title:"CHARA Array Delay Lines: Upgrades and Performance",journal:"Journal of Astronomical Telescopes, Instruments, and Systems",summary:"Modernized optical path control and performance characterization for CHARA's delay lines.",url:"https://arxiv.org/abs/2602.16009",image:"assets/chara-delay-lines.webp",alt:"Annotated photograph of the six CHARA delay-line carts: S1, S2, W1, W2, E2, and E1",credit:"CHARA Array · image supplied by N. Anugu",wideImage:true},
@@ -10,7 +10,7 @@ const projects = [
   {year:2023,category:"science",title:"The Great Dimming of RW Cephei",journal:"The Astronomical Journal",summary:"The first close-up CHARA images and spectral analysis point to dust obscuration during a remarkable fading event.",url:"https://arxiv.org/abs/2307.04926",image:"assets/rw-cep-2023-figure-5.jpg",alt:"Figure 5 CHARA H- and K-band reconstructions of RW Cephei during its Great Dimming",credit:"Anugu et al. 2023 · Figure 5"},
   {year:2023,category:"science",title:"The Three-dimensional Orbit of AC Herculis",journal:"The Astrophysical Journal",summary:"A resolved binary orbit shows that binary-induced truncation alone cannot explain the large disk cavity.",url:"https://arxiv.org/abs/2305.02408",image:"assets/ac-her-orbit-figure-2.png",alt:"Figure 2 CHARA astrometric measurements and best-fit visual orbit of the AC Herculis binary",credit:"Anugu et al. 2023 · Figure 2"},
   {year:2020,category:"instrumentation",title:"MIRC-X: A Six-telescope Interferometric Imager",journal:"The Astronomical Journal",summary:"Design, commissioning, and performance of the sensitive near-infrared CHARA beam combiner.",url:"https://arxiv.org/abs/2007.12320",image:"assets/mirc-x-figure-2.jpeg",alt:"Figure 2 photograph of the MIRC-X bench with labeled injection module, fibers, beam combiner, spectrograph, and C-RED ONE camera",credit:"Anugu et al. 2020 · Figure 2",wideImage:true},
-  {year:2018,category:"instrumentation",title:"Near-infrared Beam Imaging and Guiding for GRAVITY",journal:"Monthly Notices of the Royal Astronomical Society",summary:"Acquisition-camera methods for multiple-telescope beam imaging and guiding at the VLTI.",url:"https://arxiv.org/abs/1801.10596",art:"guiding"}
+  {year:2018,category:"instrumentation",title:"Near-infrared Beam Imaging and Guiding for GRAVITY",journal:"Monthly Notices of the Royal Astronomical Society",summary:"Acquisition-camera methods for multiple-telescope beam imaging and guiding at the VLTI.",url:"https://arxiv.org/abs/1801.10596",image:"assets/publications/p074.webp",alt:"Figure 7: GRAVITY acquisition-camera images of calibration beams in field and pupil modes",credit:"Anugu et al. 2018 · Figure 7"}
 ];
 
 const additionalPublications = [
@@ -53,21 +53,11 @@ function card(project) {
 }
 
 const featuredIds = ["2408.11906", "2607.24956", "2305.02408", "2603.09489", "2602.16009", "2007.12320"];
-const featured = document.querySelector('#featured-grid');
-if (featured) {
-  featured.innerHTML = featuredIds.map(id => projects.find(project => project.url.endsWith(id))).filter(Boolean).map(card).join('');
-}
-
 const grid = document.querySelector('#project-grid');
 if (grid) {
   const ordered = [...featuredIds.map(id => projects.find(project => project.url.endsWith(id))).filter(Boolean),
     ...projects.filter(project => !featuredIds.some(id => project.url.endsWith(id)))];
   grid.innerHTML = ordered.map(card).join('');
-  document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click', () => {
-    const filter = button.dataset.filter;
-    document.querySelectorAll('[data-filter]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-    grid.querySelectorAll('.project-card').forEach(item => { item.hidden = filter !== 'all' && item.dataset.category !== filter; });
-  }));
 }
 const journalGallery = document.querySelector('#journal-gallery');
 if (journalGallery) {
