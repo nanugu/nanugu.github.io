@@ -25,11 +25,12 @@ MANUAL = {
     # Correct figure selected; isolate the science or hardware panels.
     'p016': (6, (35, 405, 295, 600), 'orbital solution'),
     'p018': (14, (290, 70, 468, 325), 'nova V1674 Her CHARA image panels of Figure 1'),
-    'p045': (13, (120, 45, 485, 340), 'MYSTIC dewar photograph, Figure 8'),
-    'p060': (9, (135, 180, 520, 445), 'stellar surface maps of Figure 3'),
+    'p025': (11, (85, 55, 500, 250), 'SPHERE and ALMA disk images in Figure 8'),
+    'p045': (13, (148, 55, 460, 265), 'MYSTIC dewar photograph, Figure 6'),
+    'p060': (9, (140, 235, 510, 375), 'stellar surface maps of Figure 3'),
     'p063': (17, (40, 435, 565, 692), 'α Del outer orbit in Figure 10'),
-    'p064': (6, (38, 472, 295, 672), 'WR 140 visual orbit'),
-    'p071': (3, (307, 205, 558, 370), 'HR 8799 e orbit'),
+    'p064': (6, (38, 435, 295, 672), 'WR 140 visual orbit'),
+    'p071': (3, (307, 175, 558, 370), 'HR 8799 e orbit'),
     'p079': (12, (40, 48, 296, 365), 'BP Cru Brγ spectro-astrometric centroids'),
 }
 
